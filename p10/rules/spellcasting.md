@@ -8,26 +8,28 @@ Each spell belongs to at least one Spell List, broadly explaining what type of m
 Spell List | Focus | Description
 ---: | :--- | :---
 Arcane | An Arcane focus is meticulously crafted using potent materials, ranging from crystals to dragon bones. | Arcane Spells directly access the fabric of reality and tend towards being complexly specific.
-Divine | A Divine Focus is a symbol evoking the ideals of a higher being, often depicted on other equipment. | Divine Spells call on higher powers to do the work and tend towards being simple and direct.
+Divine | A Divine Focus is a symbol evoking the ideals of a higher being, often found depicted as part of some other equipment. | Divine Spells call on higher powers to do the work and tend towards being simple and direct.
 Primal | A Primal focus is a raw piece of potent material, often shaped to be used as equipment or accessories. | Primal Spells guide the world's natural flow of magic and tend towards being indirect and lasting.
 
 Spell Schools:<br>
-+ **Abjuration:** Relates to protection or warding off other magic.
++ **Abjuration:** Relates to personal protection or warding off other magicks.
 + **Conjuration:** Relates to summoning or displacing creatures or objects.
-+ **Divination:** Relates to gaining information.
++ **Divination:** Relates to gaining information or enabling communication.
 + **Enchantment:** Relates to manipulating or controlling minds.
-+ **Evocation:** Relates to directing large amounts of pure magical energy.
++ **Evocation:** Relates to directing large amounts of dangerous energies.
 + **Illusion:** Relates to affecting or decieving the senses.
 + **Necromancy:** Relates to the forces of life, death, and the akward area between the two.
 + **Transmutation:** Relates to changing the properties and abilities of object and creatures.
 
-For Example: *Spectral Weapon* belongs to the Conjuration Spell School, the Arcane Spell List, and the Divine Spell List. It can be referred to as "A Conjuration Spell", "An Arcane Spell", "A Divine Conjuration Spell", and more!
+For Example: *Spectral Weapon* belongs to the Conjuration Spell School, the Arcane Spell List, and the Divine Spell List. It can be correctly referred to as "A Conjuration Spell", "An Arcane Spell", "A Divine Conjuration Spell", and more!
 
 ### Using a Focus
+???? (AFTER CASTING A SPELL, IT IS USED UP! REGAIN 1 USED UP SPELL PER REST, ALL ON LONG REST! FOCUSES PREVENT SPELLS FROM BEING USED UP!)
+
 In order to attempt casting a Spell they know, the caster must use an item recognized as focus for at least one Spell List that the given Spell belongs to.<br><br>
 
 In order to attempt casting a Spell bound to magic item (such as a spell-scroll), the item in question can be used as a focus to do so, provided the item allows it. Whether there are any standards the caster must meet and what those are is determined entirely by the item in question. If you're allowed, your focus proficiencies don't matter.<br>
-Most commonly, a magic item will already have its standards defined for if a creature can attune to it and allow only an attuned wielder to use it as a focus to cast its bound Spells.
+Most commonly, a magic item will already have defined standards a creature must meet to attune to it and allow only an attuned wielder to use it as a focus to cast its bound Spells.
 
 ## Materials
 If a Spell has a material component, the caster must have access to the listed items in order to begin their attempt to cast that Spell. If the listed items have a defined price, it reflects the combined quality and quantity needed for the material to qualify.<br>
@@ -70,9 +72,10 @@ A "Casting Attack" counts as both a Magic Attack (made against defence, affected
 + **Blast (X):** The spell affects each space in an X by X square on the battlemap. If the Spell's range is numerical, no affected space may be outside that range. Otherwise, at least one affected space must be included by the range.
 
 ## Duration
-After having successfuly cast a Spell, its effects linger for the given duration. As the caster, you may end it at any time?<br>
-If the spell requires your Concentration to maintain, you start concentrating at the moment the duration starts. If your Concentration on the Spell breaks for any reason, the Spell ends, along with any effects that last for its duration.
+After having successfuly cast a Spell, its effects linger for up to the given duration, though the caster may intentionally end it early at any time.<br>
+If the spell requires Concentration to maintain, the caster starts concentrating at the moment the duration starts. If Concentration on the Spell is broken for any reason, the Spell ends, along with any effects that last for its duration.
 
 ### Concentration
 A creature can maintain Concentration on no more than one thing at a time, whether it is a Spell or some other ability.<br>
-After a Concentrating creature takes any amount of damage, it must make a Will Save against its Stress. On a failed Save, the duration of the thing the Concentration is maintained for immidiately ends.
+While a creature is concentrating, taking any amount of damage will accumulate stress and risk breaking its Concentration. After it takes damage, add the amount of damage taken to its Active Stress. Then, it must make a Will Save against its Active Stress, breaking the Concentration on a failed Save.<br>
+A creature's Active Stress is reset to equal its Standard Stress when its Concentration ends.

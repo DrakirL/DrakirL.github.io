@@ -67,8 +67,8 @@ You also know the direction towards the Branded creature’s location at all tim
 Your Brand remains for up to a day, until you Brand a different creature, you use 1 Action on your turn to touch the creature and remove your Brand, or your Brand is dispelled (as if it were a Spell you casted).
 
 ### Level 1: Enhancement? Rite
-You can use 1 Action on your turn to enhance up to two weapons you are holding. You can use a weapon you've enhanced this way as though it was any type of Focus. The enhancement remains for a minute, until you let go of the weapon, or you use this ability again.<br>
-When you enhance the weapon, choose one Elemental or Spiritual damage type. When you deal damage with the enhaced weapon, you may change any Physical damage dealt to the type you chose.
+You can use 1 Action on your turn to enhance up to two weapons you're holding. You can use a weapon you've enhanced this way as though it was any type of Focus. The enhancement remains for a minute, until you let go of the weapon, or you use this ability again.<br>
+When you enhance the weapon, choose one Elemental or Spiritual damage type. When you deal damage with the enhanced weapon, you may change any Physical damage dealt to the type you chose.
 
 ### Level 1: Sixth Sense
 **Prerequisite:** *Sworn Enemy*.<br>
@@ -97,16 +97,16 @@ If you do so, any damage dealt by the Attack is halved.
 ## Exorcist Subclass: Order of Bloodletters
 THEME: Blood carries the essence of your life, brimming with your miraculous potential as an individual. As with everything else, it should be wielded against your enemies.
 
-### Level 1: Sanguine Strikes/Brand?
-You can use 1 Action to take 1 Withering damage and deal 1d4 to someone else? (PHRASING? DETAILS?)
-
 ### Level 1: Flagellant
 Increase your Maximum HP by 5.<br>
 After you deal damage to yourself, your gain Temporary HP equal to non-Temporary HP you lost.
 
-### Level 2: ???
+### Level 1: Vitality Strike?
+You can use 1 Action to take 1 Withering damage and deal 1d4 to someone else? (PHRASING? DETAILS?)
+
+### Level 2: Boiling Blood?
 You can use 2 Actions on your turn to roll a die of your choice (d4, d6, d8, d10, d12) and deal yourself Withering damage equal to the result.<br>
-Each other creature no more than 1 pace outside your Reach must make a Strength Save against your Magic Might, taking damage equal to the result on a failed Save, or half as much on a Success.
+Each other creature no more than 1 pace outside your Reach must make a Strength Save against your Magic Might. A creature takes Withering damage equal to the result on a failed Save, or half as much on a Success. 
 
 ### Level 3: Cleanse Bad Blood? Purify?
 You can use 1 Action on your turn to deal 1 Withering damage to one creature within your Reach. When you do so, you may also remove one of the following Conditions affecting that creature:<br>
@@ -117,7 +117,7 @@ Blinded, Charmed, Deafened, Frightened, Poisoned, Stunned.
 When you would become Blinded, Charmed, Deafened, Frightened, Poisoned, or Stunned, you can deal 1 Withering damage to yourself to prevent the Condition.
 
 ### Level 5: Sanguine Saint?
-Whenever you roll a "blood die", roll it twice and use either result?
+Whenever you roll a "blood die", roll it twice and use either result. (PHRASING? DETAILS?)
 
 ## Exorcist Subclass: Order of Collectors
 THEME: Lost relics, forbidden scriptures, malicious curses. Everything man made yet supernatural is on the table. (PHRASING?)
@@ -149,7 +149,7 @@ You can use 1 Action on your turn to teleport to an empty space you can see wher
 ???
 
 ## Exorcist Subclass: Order of the Lost
-THEME: The difference between life, death, and undead is purely sematic. We're all spirits possesing shells, and realizing this will set you free.
+THEME: The difference between life, death, and the undead is purely sematic. We're all spirits possesing shells, and realizing this will set you free.
 
 ### Innate Properties
 + **Misaligned?:** You count as an Undead as well as a Humanoid.
@@ -164,7 +164,7 @@ THEME: The difference between life, death, and undead is purely sematic. We're a
 When you take the Move Action on your turn, you can magically step into the veil between the planes, allowing you to walk through other creatures and objects as though they were Difficult Terrain.<br>
 When you end your turn whilst ???, you must either return to the plane you left or "Spend Resource". (DETAILS? PHRASING?)<br>
 If you end your turn inside an occupied space (creature or object, PHRASING?), you take 1? Sonic damage.<br>
-If you are inside an occupied space when you return to normal (PHRASING?), you are immidiately shunted to the nearest unoccupied space and take Sonic damage equal to the number of paces you moved.
+If you are inside an occupied space when you return to normal (PHRASING?), you are immidiately shunted to the nearest unoccupied space and take Sonic damage equal to the number of paces you were moved.
 
 ### Level 5: Rite Revival?
 If you have an active *Blood Rite* when you take lethal damage, you may end the rite to have the damage not be lethal and regain 1 HP?
@@ -178,11 +178,11 @@ THEME: Werewolves, baby >:D (PHRASING?)
 + **Rite of Predation:** If you have *Enhancement Rite*, you can use its ability whilst transformed to apply its effects to any natural weapons the new form can properly use. The enhancement ends when you return to your true form.(PHRASING?)
 
 ### Level 1: Quell the Beast?
-Provided your current HP is higher than half your Maximum HP, you retain full control whilst transformed. (PHRASING? DETAILS?)
+Provided your current HP is no lower than half your Maximum HP, you retain full control whilst transformed. (PHRASING? DETAILS?)
 
-### Level 1: Voracious Brand? Favorite Meal?
+### Level 1: Voracious Brand
 **Prerequisite:** *Baleful Brand*?<br>
-Whilst transformed, you gain Advantage on any Martial Attack you make against a Branded Creature/Sworn Enemy using your natural weapons. (PHRASING? DETAILS?)
+Whilst transformed, you gain Advantage on any Martial Attack you make against a Branded creature using your natural weapons. (PHRASING? DETAILS?)
 
 ### Level 2: ???
 Healing?
@@ -226,11 +226,11 @@ You can suppress the negative effect of a Formula temporarily? Once per scene?
 
 ### Formulas
 
-#### Rubbery Flesh?
+#### Spongey Flesh?
 Resistance to Crushing damage, Vulnrability to Slashing damage?
 
-#### ???
+#### ??? Flesh? Chain-Link Skin?
 Resistance to Slashing damage, Vulnrability to Piercing damage?
 
-#### Spongy Flesh?
+#### Stoney Flesh?
 Resistance to Piecing damage, Vulnrability to Crushing damage?

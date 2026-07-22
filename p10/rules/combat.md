@@ -7,7 +7,7 @@
 ## Staying Alive
 A creature's hardiness is expressed in the form of Hit Points, or HP for short.<br>
 As long as a creature has at least 1 HP, it is healthy enough state to stand up and act as normal. If a creature has 0 or fewer HP... Well, we'll get to that later...<br>
-The main way of reducing a creature's HP is by dealing damage, through Attacks, Spells, and other events or abilities. Whenever a creature takes damage, reduce its current HP by the amount of damage taken and increase its Stress by that much.
+The main way of reducing a creature's HP is by dealing damage, through Attacks, Spells, and other events or abilities. Whenever a creature takes damage, subtract the amount of damage taken from its current HP.
 
 ### Damage Types & Resistances
 Whenever damage is dealt, its "type" is specified. This does not inherently come with any drawbacks or benefits, but could be used that way for flavor and fun interactions.<br>
@@ -41,15 +41,16 @@ The damage types are sorted into categories for ease of reference. As a design r
 #### <br>
 
 ### Lethal Damage & Death's Door
-If a creature takes damage that reduces its HP to 0 or below, that damage is considered Lethal. When a creature takes Lethal damage, its controller decides whether to relinquish their control (by dying or falling unconcious for an indeterminate amount of time, depending on context and the attacker's intent) or remain active on Death's Door.<br>
-A creature is considered to be on Death's Door as long as it has 0 or fewer HP without having been taken out.<br>
-A creature on Death's Door can't maintain Concentration and only regains up to 1 Action per Round.<br>
-When a creature enters Death Door, it instantly loses Actions until it has no more than 1 remaining.<br>
+If a creature takes damage that reduces its HP to 0 or below, that damage is considered Lethal. When a creature takes Lethal damage, its controller decides whether to relinquish their control (by dying or falling unconscious for an indeterminate amount of time, determined by the surrounding context and the attacker's intent) or remain active on Death's Door.<br><br>
 
-### Exhaustion
-Whenever a creature takes Lethal damage, its Exhaustion is set to the absolute value of its now negative HP, unless the Exhaustion is already greater.<br>
+A creature is considered to be on Death's Door as long as it has 0 or fewer HP and is choosing to remain in control.<br>
+A creature on Death's Door can't maintain Concentration and only regains up to 1 Action per Round.<br>
+When a creature enters Death Door, it instantly loses Actions until it has no more than 1 remaining.
+
+#### Exhaustion & the Death Threshold
+Whenever a creature takes Lethal Damage, increase its Exhaustion by the amount that damage exceeds the creature's HP (treating negative values as 0). (PHRASING?)<br>
 Whenever a creature that has any Exhaustion makes any kind of Test, subtract its Exhaustion from its total roll.<br>
-A creature can have an amount of Exhaustion up to their Death Threshold and remain active. If a creature's Exhaustion EVER exceeds its Maximum Health, it immidiately dies (or falls unconcious for an indeterminate time, if the GM is feeling merciful).<br>
+A creature can have an amount of Exhaustion up to its Death Threshold and remain active. If a creature's Exhaustion EVER exceeds its Death Threshold, it immidiately dies (or falls unconscious for an indeterminate time, if the GM is feeling particularily merciful).
 
 ## Actions
 During combat, every second counts, and it is important to know how every moment of every round is spent. To do this, we use Actions. Each creature gains a fresh set of Actions at the start of the Action Scene. A creature regains any Actions it has used up *AFTER* finishing its turn.<br>
@@ -90,8 +91,8 @@ Prepare for the worst and steel your nerves by using any number of Actions.<br>
 Until the start of your next turn, you add a bonus to your Defence, your Awareness, and any Save you make equal to the number of Actions used.
 
 #### Care Action
-Make a Test of Medicine to try and mitigate the damage a severly hurt creature has taken (Difficulty = 10 + target's Exhaustion).<br>
-On a success, the creature is regains up to 1* HP. A creature can't be restored above 0 HP this way.<br>
+Attempt to mitigate the pain a creature within your reach is suffering. Make a Test of Medicine with Difficulty equal to 10 + the target's Exhaustion.<br>
+On a success, the creature gains up to 1* HP. A creature cannot be restored above 1 HP this way, and a creature that has regained any HP this way can't do so again during the same Shift.<br>
 This Action is Interruptible.
 
 #### Fetch/Equip/Inventory/Sort? Action
@@ -121,8 +122,7 @@ The details depends on the Spell being cast.<br>
 ### Pre-Defined Reactions
 
 #### Boost Reaction
-When another creature within your reach makes a Test of Skill, you can use 1 Action to support them.<br>
-Roll a d8 for each used Action and add their results to the total.<br>
+When another creature within your reach makes a Test of Skill, you can use 1 Action to support them by rolling a d8 and adding its result to their total.<br>
 *For roleplay reasons, you have to descibe how your efforts are helping to do so. Have good reasons, and your declaration could be allowed some room for vagueness or generous interpretation*<br><br>
 
 Alternatively, when a allied creature makes an Attack against a target that is within your Reach, you can add a d8 to the Attacker's total in the same way.
@@ -188,8 +188,8 @@ A Poisoned creature gains Disadvantage on any Test (maybe not Saves?) it makes.
 #### Stunned
 A Stunned creature is Blinded, Deafened, and Incapacitated. It also can't regain any of its Actions.
 
-#### Unconcious
-An Unconcious creature is Blinded, Deafened, and Incapacitated. It also can't regain any of its Actions. It also falls down and can't hold on to anything. Its Defence and Awareness are treated as though they were 0.
+#### Unconscious
+An Unconscious creature is Blinded, Deafened, and Incapacitated. It also can't regain any of its Actions. It also falls down and can't hold on to anything. Its Defence and Awareness are treated as though they were 0.
 
 ### Other
 
@@ -206,10 +206,10 @@ If a creature is landed on by a creature no smaller than itself, the falling dam
 
 #### Holding Breath
 Creatures generally need to breathe. If a creature isn't meeting this need at the end of its turn, it gains 1 Exhaustion.<br>
-If a creature is breathing, it can start holding its breath as part of any other Action by making a Difficulty 0 Test of Endurance, bypassing its need to breathe for up to 2* Rounds.
+If a creature is breathing, it can start holding its breath at any point by making a Difficulty 0 Test of Endurance, bypassing its need to breathe for up to 2* Rounds.
 
 #### Downed
-A creature can "down itself" as part of any other action. Smaller "Hitbox". Some Partial Cover can become Full Cover. (PHRASING? DETAILS?)<br>
+A creature can "down itself" as part of any other Action it takes. Smaller "Hitbox". Some Partial Cover can become Full Cover. (PHRASING? DETAILS?)<br>
 Whilst a creature is downed, its Speeds are halved.<br>
 A downed creature can use 1 Action to stand up. Taking this Action is Interruptible.<br>
 An airborne creature that is forcefully knocked down falls to the ground before being downed upon landing, taking falling damage as normal.
@@ -365,4 +365,4 @@ There are a few specific types of equipment or spells that can grant a creature 
 
 ## Other
 
-+ Healer's Kit: Costs 5 gc and has up to 10 uses (5 sc per use). Expend one use as you take the Care Action to double its healing.
++ Healer's Kit: Costs 5 gp and has up to 10 uses (5 sp per use). Expend one use as you take the Care Action to double its healing.

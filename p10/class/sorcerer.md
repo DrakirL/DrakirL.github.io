@@ -37,15 +37,15 @@ Choose a Sorcerer Subclass. You may count each Talent listed under it count as a
 Your options are the following:
 + Abberrant Mind
 + Chosen One
++ Constructed?
 + Deathtouched
 + Draconic Ancestry
 + Giant's Soul
 + Greenheart
-+ Imperial Bloodline
++ Imperial Birthright
 + Primordial Conduit
 + Runechild
 + Stormborn
-+ *TBD*
 #### <br>
 
 Pick a Level 1 Talent from your chosen Sorcerer Subclass.
@@ -79,27 +79,27 @@ When you cast a Spell you know without using a Focus, your Mana Spend Limit is i
 Learn 1 Spell from your Sorcery List.<br>
 Increase your Maximum MP by 1.
 
-### Level 2: Quickened Casting?
+### Level 2: Quickened Casting
 **Prerequisite:** You've cast a Spell without using a Focus before.<br>
 After you cast a Spell you know without using a Focus, you can regain 1 used Action.<br>
 After doing so, you can't do so again until you've either finished a Rest or entered a new Action Scene.
 
-### Level 3: Second Nature
+### Level 3: ???
+**Prerequisite:** You've cast a Spell without using a Focus before.<br>
+???
+
+### Level 4: Overflowing Power?
 **Prerequisite:** You've cast a Spell without using a Focus before.<br>
 After you cast a Spell you know without using a Focus, you gain Excess MP equal to the amount of non-Excess MP you spent on it.
 
-### Level 4: ???
-**Prerequisite:** You've cast a Spell without using a Focus before?<br>
-???
-
 ### Level 5: Nexus of Power
 **Prerequisite:** Maximum MP (30+).<br>
-On your turn, you can restore X HP to yourself and gain X MP, where X is equal to half your Maximum MP.<br>
+On your turn, you can gain X HP and X MP, where X is equal to half your Maximum MP.<br>
 If this brings you out of Death's Door, you regain any Actions that you had lost because of it. (PHRASING?)<br>
 If this brings you above your Maximum MP, you gain the excess as Excess MP. (PHRASING?)<br>
 After doing this, you can't do so again until you've finished a Long Rest.
 
-## Sorcerer Subclass: Imperial Bloodline
+## Sorcerer Subclass: Imperial Birthright
 THEME: You've been gifted since birth. And so have your forefathers? ???
 
 ### Inherent Properties
@@ -136,7 +136,7 @@ You are immune to the Charmed and Frightened conditions.<br>
 If a creature is either Charmed or Frightened of you, any Casting Test? you make against it gains Advantage, and any Save it makes against a Spell you cast gains Disadvantage.
 
 ## Sorcerer Subclass: Runechild
-THEME: The weave just sticks to you? ???
+THEME: You're simply just gifted? or enhanced?
 
 ### Inherent Properties
 + **Attuned School?:** When you pick this Subclass, choose a School of Magic to be your Sorcery School. If you know a Spell that belongs to your Sorcery School, you can cast it without using a focus.

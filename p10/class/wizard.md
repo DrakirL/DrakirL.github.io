@@ -69,7 +69,7 @@ You learn 2 Arcane Spells.
 
 ### Level 2: Focused Intent
 During a Rest, you can focus you mind to intentionally draw strength from the ambiant mana of your surroundings.<br>
-Upon finishing the Rest, you gain Excess MP equal to your MP Bonus.
+Upon finishing the Rest, you gain MP equal to your MP Bonus.
 
 ### Level 3: Improved Spell Mastery
 **Prerequisite:** *Spell Mastery*, Know 10 or more Arcane Spells.<br>
@@ -77,7 +77,7 @@ You can now select up to two Arcane Spells you know as Signature Spells; a First
 Whenever you cast your First Signature Spell, its Base Cost is reduced by 1.<br>
 Whenever you cast your Second Signature Spell, its Base Cost is reduced by 2.
 
-### Level 3: Improved Arcane Sigil?
+### Level 4: Improved Arcane Sigil?
 **Prerequisite:** *Arcane Sigil*.<br>
 ???
 

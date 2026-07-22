@@ -57,8 +57,9 @@ You learn to spot and read the secret druidic signs, which are hidden simple des
 *As GM, I beg of you to ask "are there any Druidic Markings here?" from time to time. I will forget to mention them, but they're supposed to be all around and act as a free hint system.*
 
 ### Level 1: Wild Shape
-You learn the forms of three different creatures of your choice; One Small or smaller, one Medium, and one Large or larger. Each form learned this way must be that of an Unlevelled Beast.<br>
-Provided you have no used Actions, you can spend 1 MP on your turn to shape-shift into one of the forms you've learned. Your inventory melds into the new form and can't be accessed, used, or otherwise benefitted from.<br>
+You learn the forms of three different creatures of your choice; One Small or smaller, one Medium, and one Large or larger. Each form learned this way must be that of an Unlevelled Beast.<br><br>
+
+Provided you have no used Actions, you can spend 1 MP on your turn to transform into one of the forms you've learned. Your inventory melds into the new form and can't be accessed, used, or otherwise benefitted from.<br>
 Whilst transformed in this way, the following rules apply:
 + Your appearance, size, and creature type are that of the form's.
 + You use the form's Attributes instead of your own.
@@ -66,12 +67,12 @@ Whilst transformed in this way, the following rules apply:
 + You use the form's Learned Skills instead of your own.
 + You use the form's Defence and Awareness instead of your own.
 + You have only the form's Training and Proficiencies.
-+ You have only this Talent and the form's Talents.
 + You have only the form's physical capabilities and senses.
++ You have only this Talent and the form's Talents. (PHRASING? DETAILS?)
 + Any items merged into your form counts towards your Carrying Capacity.
 #### <br>
 
-When you end your turn whilst transformed, you regain 1 HP. Then, you must either return to your true form or spend 1 MP to remain transformed. You must make this choice before you regain any Actions.<br>
+After ending your turn whilst transformed this way, you regain 1 HP. Then, you must either return to your true form or spend 1 MP to remain transformed. You make this choice before regaining your Actions.<br>
 You are also forced to return to your true form if you either enter Death's Door or die outright.
 
 ### Level 1: Safari
@@ -86,6 +87,9 @@ You learn a new form for your *Wild Shape*. It must be of a beast with a Level n
 
 ## Level 2: Speak With Plants?
 **Prerequisite:** *Traditional Wisdom*
+???
+
+## Level 3: ???
 ???
 
 ## Level 4: Feel it in the winds?
@@ -110,35 +114,34 @@ Regardless of your form, when you take the Move Action on your turn you can choo
 + Pass Through Fire: Your Walk Speed is doubled and your movement can't be Interrupted.
 + Pass Through Water: You have Swim Speed equal to your Walk Speed and can breathe underwater.
 
-### Level 3: One with the Wilds
+### Level 3: Elemental Wild Shape
 **Prerequisite:** *Wild Shape*.
-You learn 4 new forms for your *Wild Shape*: an "Air Elemental", an "Earth Elemental", a "Fire Elemental", and a "Water Elemental". (Are these forms Level 3? If they are, that's perfect.)
+You learn 4 new forms for your *Wild Shape*: an "Air Elemental", an "Earth Elemental", a "Fire Elemental", and a "Water Elemental". You can transform into any Level version of these forms with a Level no higher than your own. (PHRASING?)
 
 ## Druid Subclass: Circle of the Moon
 THEME: Morphin'
 
-### Level 1: Feral Guardian?
+### Level 1: Inner Beast? The Wild Side?
 **Prerequisite:** *Wild Shape*.<br>
-Whenever you spend non-Excess MP to activate or extend your *Wild Shape*, you gain 1 Excess MP?
+Whilst you are transformed by your *Wild Shape*, your Skill Bonus is increased by 1? Should increase DEF & AWA...
 
 ### Level 1: Rejuvenation?
 **Prerequisite:** *Wild Shape*.<br>
-Whenever you spend non-Excess MP to activate or extend your *Wild Shape*, you gain 1 Excess MP?
+???
 
-### Level 2: Thousand Forms? Metamorphosis?
-Learn the *Alter Self* Spell. It counts as a Primal Spell for you.
-When you cast the *Alter Self* Spell, its Base Cost is 0.<br>
-You can cast the *Alter Self* Spell whilst transformed by your *Wild Shape*. 
+### Level 2: Second Nature
+Whenever you spend non-Excess MP to activate or extend your *Wild Shape*, you gain 1 Excess MP.
 
-### Level 3: Elemental Wild Shape? Primordial Shape/Form/Infusion?
+### Level 3: Primordial Infusion?
 When you use your *Wild Shape*, your may choose one Elemental damage type and infuse its energy into the form you assume, giving you the following benefits:
 + Any damage you take of the damage type infused into your form is halved.
 + When you deal damage with a Martial Attack, you may change any Physical damage dealt to the type your form is infused with.
 
 ### Level 4: Thousand Forms? Evolutionary Leap?
-???
+Learn the *Alter Self* Spell. It counts as a Primal Spell for you. If you already knew it, learn a Primal Spell of your choice.<br>
+Regardless of your form, you can cast the *Alter Self* Spell without using a Focus. When you do so, its Base Cost is 0.
 
-### Level 5: Inner Beast?
+### Level 5: ???
 ???
 
 ## Druid Subclass: Circle of the Land

@@ -12,7 +12,7 @@
 + **Weapons:** Simple Melee. Simple Ranged.
 + **Armor:** Light.
 + **Shields:** Small.
-+ **Focus:** None.
++ **Focus:** Any one.
 
 ## Starting Knowledge
 + **Skills:** Any one.
@@ -56,16 +56,16 @@ You have recieved a Boon from a greater entity, in the shape of a physical objec
 Choose one of the following benefits:
 
 #### Boon of the Bauble
-Your Boon is an accessory radiating an eldritch aura you must perpetually wear as no one, including yourself, is able to remove it from your person.<br>
+Your Boon is an accessory radiating an eldritch aura you must perpetually wear. No-one, including yourself, is able to remove it from your person. Wearing it does not count towards your carrying capacity.<br>
 You can perform an hour-long ritual to summon a *Familiar*. You can only have one familiar at a time. (PHRASING? DETAILS!)<br>
 Your Familiar is a Tiny creature of the same type as the entity that gave you the Boon. Its Level is the same as yours, each of its Attributes is 0, and it has 4 Walk Speed and 4 Fly Speed.<br>
-It understands all languages you do (though it can't speak), shares all your Training, and has the same Learned Skills as you do.<br>
+It understands all languages you do (though it can't speak) and shares all your Learned Skills and Training.<br>
 In an Action Scene, it has 1 Action each round, but can move once before using it on its turn. (PHRASING?)<br>
 Your Familiar has no MP of its own, instead sharing access to yours.<br><br>
 
 Your Familiar can use 1 Action on its turn to make a Magic Range Attack with a range of 5 paces, dealing 1* damage on a hit. You choose the type for this damage when you gain this feature.<br><br>
 
-If Warlock is your main Class, you also gain the following benefits:<br>
+If Warlock is your main Class, you also gain the following benefits:
 + You belong to the Expert Class Group.
 + You learn any 2 Skills.
 
@@ -73,38 +73,40 @@ If Warlock is your main Class, you also gain the following benefits:<br>
 Your Boon is an Advanced Melee Weapon of your choice, imbued with great power and inexorably bound to you.<br>
 You can use 1 Action on your turn to summon your Boon into your hand from wherever it is.<br><br>
 
-If Warlock is your main Class, you also gain the following benefits:<br>
+If Warlock is your main Class, you also gain the following benefits:
 + You belong to the Warrior Class Group.
 + You become Proficient with Advanced Melee Weapons and Heavy Armor.
 
 #### Boon of the Book
-Your Boon is a tome full of otherworldly glyphs and pictures that only you can comprehend.<br>
-You can perform a 1 minute ritual reading your Boon to ask a question directed towards the entity that gifted it to you. Its answer to your question appears within the Boon's pages. Once you've done so, you can't do so again until you've finished a Long Rest. (PHRASING?)<br>
+Your Boon is a tome full of otherworldly glyphs and pictures that only you can comprehend. The contents of the tome detail<br>
+You can perform a minute-long ritual reading your Boon to ask a question directed towards the entity that gifted it to you. One blank page within the Boon is filled in with the answer it gives to your question. Your Boon starts with 10 blank pages.<br>
 You can perform a minute-long ritual to summon a new copy of your Boon into your hands, causing the original to disintegrate, wherever it is.<br><br>
 
-If Warlock is your main Class, you also gain the following benefits:<br>
+If Warlock is your main Class, you also gain the following benefits:
 + You belong to the Mage Class Group.
 + You learn any two Spells.
-
 
 ### Level 1: Patron's Favor? *(Repeatable)*
 **Prerequisite:** *Pact Boon*.<br>
 You gain one of the following benefits, determined by the Boon you've chosen:
 
 #### Boon of the Bauble
-???
+Learn one new Spell.
+Get a whole bunch of money?
 
 #### Boon of the Blade
-Increase your Maximum HP by 1?
+Learn one new Spell.
+Increase your Maximum HP by 1.
 
 #### Boon of the Book
-Learn any Spell?
+Learn one new Spell.
+Add 5 blank pages to your Boon.
 
 ### Level 1: Overwhelming Power
-You can spend your HP to empower a Spell as you cast it. HP spent this way doesn't count towards your Mana Spend Limit.<br>
-You can't go into the negatives. (PHRASING)?
+You can spend any combination of both MP and HP to empower a Spell as you cast it.<br>
+HP spent this way doesn't count towards your Mana Spend Limit. You can't go into the negatives. (PHRASING???)
 
-### Level 2: ?
+### Level 2: Greater Secrets?
 ???
 
 ### Level 3: Improved Pact Boon?
@@ -112,18 +114,16 @@ You can't go into the negatives. (PHRASING)?
 You gain one of the following benefits, determined by the Boon you've chosen:
 
 #### Boon of the Bauble
-In an Action Scene, your Familiar now has 2 Actions each round?
-In an Action Scene, your Familiar can take up to 2 turns each round?
-When an Action Scene starts, your Familiar can take an extra turn before the start of the first Round?
+If your Familiar isn't Incapacitated when an Action Scene starts, it can take an extra turn before the start of the first Round.
 
 #### Boon of the Blade
-You can use your Pact Boon to make a Martial Range Attack with the same effects on a hit as it would have on a normal, properly made attack. The attack's range is 10 times the weapon's Reach.
+When an Attack is made against your or a target entirely within your Reach, you can use 1 Action to Block against that attack with your Boon using a d10.
 
 #### Boon of the Book
-You can perform a 1 minute ritual reading your Boon to regain all your MP.
+You can perform a minute-long ritual reading your Boon to regain all your MP.
 Once you've done so, you can't do so again until you've finished a Long Rest.
 
-### Level 4: ???
+### Level 4: Greatest Secret?
 ???
 
 ### Level 5: Master of the Boon?
@@ -131,9 +131,11 @@ Once you've done so, you can't do so again until you've finished a Long Rest.
 You gain one of the following benefits, determined by the Boon you've chosen:
 
 #### Boon of the Bauble
-When you die, your soul is captured by your Familiar. After it finishes a Rest, it will ressurect you at no cost.
+When you die, your soul is captured within your Bauble. Any creature, including your familiar, can use your bauble and perform an hour-long ritual to ressurect you for free. (PHRASING? DETAILS?)
+
 #### Boon of the Blade
 When you use your Pact Boon to kill a creature, you regain HP equal to its Level.
+
 #### Boon of the Book
 You can perform rituals reading your Boon an unlimited number of times?
 

@@ -95,7 +95,7 @@ You can now regain HP using *Second Wind* an unlimited number of times, but no m
 You can use 1 Action at any time to swap places with an ally creature entirely within your Reach.<br>
 When you do so, roll your Maneuver Die and subtract it from the total of the next Attack made against either of you during the current turn.
 
-#### Commander's Strike
+#### Command
 You can use 1 Action on your turn to direct an ally creature to strike. If it can see or hear you, it may immediately use 1 Action to make a Martial Attack. If it does, roll your Maneuver Die and add it to that creature's total for that Attack.
 
 #### Disarming Strike
@@ -124,13 +124,13 @@ You can use 1 Action at any time to double your Reach for the next Melee Attack 
 When you make that Attack, roll your Maneuver Die and add it to your total.
 
 #### Parry
-When a creature makes a Melee Attack against you, you can use 1 additional Action to Block against using your Maneuver Die. (PHRASING?)
+When a creature makes a Melee Attack against you, you can use 1 Action to Block against it using your Maneuver Die.
 
 #### Precise Strike
-When you make a Martial Attack on your turn, you can use 1 additional Action to roll 1d4 + your Maneuver Die and add them to your total.
+When you make a Martial Attack on your turn, you can use 1 additional Action to roll your Maneuver Die twice and add one of the results to your total.
 
 #### Riposte
-When a creature within your Reach makes a Melee Attack against you, you can use 1 Action to make a Martial Melee Attack against it, roll your Maneuver Die and add it to your total. On a hit, you interrupt the triggering Attack.
+When a creature within your Reach makes an Attack, you can use 1 Action to make a Martial Melee Attack against it. Roll your Maneuver Die and add it to your total. On a hit, you interrupt the triggering Attack.
 
 #### Shoving Strike
 When you make a Martial Attack, you can use 1 additional Action to roll your Maneuver Die and add it to your total. On a hit, you may also shove the target up to 1* paces away from you.
@@ -148,7 +148,7 @@ THEME: Wield weapons you make yourself?
 Modification! Choose an Elemental damage type. The modified weapon now deals damage of that type. (PHRASING? DETAILS?)
 
 ### Level 1: ???
-???
+Modification! Either increase the modified weapon's Reach by 1 pace, or double its Range. ???
 
 ### Level 2: Quickdraw
 You can use 1 Action on your turn to stow a weapon you're wielding, draw a different weapon, and make a Martial Attack properly using the drawn weapon.
@@ -177,7 +177,7 @@ Having practiced ???, you gain the following benefits:
 ???
 
 ## Knight Subclass: Bladesinger
-THEME: ???
+THEME: Channel your will into the weapons you wield, seamlessly combining martial means and magic potential. In combat, the union carries the best parts of each approach.
 
 ### Level 1: ???
 **Prerequisite:** Proficiency (Advanced Melee Weapons), Proficiency (Advanced Range Weapons).<br>
@@ -210,7 +210,7 @@ When you hit a creature with a Martial Attackwhile you have any Temporary HP, yo
 ???
 
 ## Knight Subclass: Champion
-THEME: Heroics is a simple sport. You are a world class professional.
+THEME: "Fighting" is a simple sport. You are a world class professional.
 
 ### Level 1: ???
 ???
@@ -218,19 +218,20 @@ THEME: Heroics is a simple sport. You are a world class professional.
 ### Level 1: Simply Superior
 Increase all of your Attrubutes by 1, up to 5 for each.
 
-### Level 2: Fighting Master?
+### Level 2: "The Right Style for the Situation"?
 **Prerequisite:** *Fighting Style*.<br>
 You can now use any of three options from your *Fighting Style* talent.<br>
 After you use one, you can't use any of them until you've regained your Actions.
 
-### Level 3?: ???
+### Level 4: Improved Fighting Style
 **Prerequisite:** *Fighting Style*.<br>
-You can use Fighting Styles up to twice per round. (PHRASING?)
+You can use the effect of a Fighting Style up to twice per round. (PHRASING?)
 
 ## Knight Subclass: Gladiator
 THEME: Anything is a proper weapon in your hands?
 
 ### Level 1: Pit Fighter?
+**Prerequisite:** Proficiency (Simple Melee Weapons), Proficiency (Small Shields).<br>
 THEME? Giving you the following benefits:
 + You can treat any object smaller than you (within reason... DETAILS?) as a Simple Melee Weapon with the "Damage (X)" and "Thrown (Y)" properties, where X is 1 + its Size Value and Y is 1 + your base Throwing Range.
 + You can treat any object smaller than you (within reason... DETAILS?) as a Small Shield with the "Block (d6)" property.

@@ -72,15 +72,15 @@ When you take the Move Action, you can spend 1 MP to double the total movement g
 
 ### Level 1: Deflection
 When you are targeted by a Martial Attack, you can use 1 Action to Block against it using 2d4 (PHRASING?).<br>
-If an Attack you've Blocked this way ends up missing you, you may select a new valid target and retry it. (PHRASING?)<br>
+If an Attack you Block this way ends up missing you, you may select a new valid target and retry it. (PHRASING?)<br>
 A Melee Attack redirected this way is aimed from the original attacker's position using its Reach.<br>
 A Range Attack redirected this way is aimed from your position using your Throwing Range.<br>
 
 ### Level 1: Parkour
 Provided you are wearing no armor, you gain the following benefits:
 + Your Walk Speed is increased by 1 pace.
-+ You can walk across liquid surfaces, only starting to sink once your movement ends.
-+ You can walk up walls, only starting to fall once your movement ends.
++ You can run across liquid surfaces, only starting to sink once your movement ends.
++ You can run up solid vertical surfaces, only starting to fall once your movement ends.
 + You can use your Walk Speed whilst airborne, falling 1 pace for every 1 pace you move horizontally.
 + When you would take falling damage, you can make a Test of Acrobatics (Difficulty = 10 + the distance fallen) to reduce the damage you take by 1*.
 
@@ -100,6 +100,7 @@ Ki Feature: Works like the special Action granted by an *Astral Projection* spel
 Become Invisible, take halved damage, and able to planeshift. (DETAILS? PHRASING?)
 
 ### Level 5: Perfect Self
+**Prerequisite:** *Magic Discipline*?<br>
 You are immune to all Spiritual damage?<br>
 In addition, you no longer need to eat, drink, or sleep.
 

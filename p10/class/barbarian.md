@@ -87,7 +87,6 @@ If the target's remaining HP is greater than 0 when it is dealt Lethal damage th
 When you enter your Rage on your turn, you may also move up to your Speed (PHRASING?) and make a Martial Melee Attack as part of the same Action.
 
 ### Level 4: Unfaltering
-**Prerequisite:** *Danger Sense*.<br>
 Provided you aren't Blinded, Deafened, or Incapacitated, no Save you make can gain Disadvantage.
 
 ### Level 5: Untempered Frenzy
@@ -99,7 +98,7 @@ THEME: Dedicated duelling-tank (Phrasing?) (Focus on damage reduction, redirecti
 
 ### Level 1: ???
 **Prerequisite:** *Rage!*.<br>
-When you hit a creature with a Martial Melee Attack whilst your Rage is active, they are goaded by the spirits of your fallen ancestors. If it can be frightened, the goaded creature gains Disadvantage on any Attack it makes against a target other than you.<br>
+When you hit a creature with a Martial Melee Attack whilst your Rage is active, they are goaded by the spirits of your fallen ancestors. If a creature goaded this way can be Frightened, it gains Disadvantage on any Attack it makes against a target other than you.<br>
 A creature keeps being goaded by you until your Rage ends or you goad another creature.
 
 ## Barbarian Subclass: The Berserker's Path
@@ -111,46 +110,45 @@ When you enter your Rage, choose any number of creatures within 10 paces of you.
 When a creature that is Frightened this way regains its Actions, it may repeat the Save. On a success, it stops being Frightened of you.
 
 ### Level 1: Frenzied Flailing
-You can use 1 Action on your turn to make up to 3 Martial Attacks, provided each Attack is made against a different creature. (Any limiters, like two Actions? DETAILS?)
+You can use 2 Actions on your turn to make up to 3 Martial Melee Attacks, provided each Attack is made against a different creature.
 
 ### Level 2: Mindless Rage
 **Prerequisite:** *Rage!*.<br>
-While your Rage is active, you are immune to the Charmed and Frightened conditions.<br>
-If you are either Charmed or Frightened, the effect of those conditions are suppressed whilst your Rage is Active.
+While your Rage is active, you are can't be Charmed or Frightened.<br>
+If you are Charmed or Frightened when you enter your Rage, the effects of those conditions are suppressed until your Rage ends.
 
 ### Level 3: Carve a Path?
 After you deal Lethal damage to a creature on your turn, you can regain 1 used Action.<br>
 After doing so, you can't do so again until you've regained your Actions.
 
 ### Level 4: ???
-???
+More damage to frightened creatures?
 
 ### Level 5: ???
 ???
 
 ## Barbarian Subclass: The Cannibal's Path 
-THEME: ??? (Focus on long term sustain/recovery and chasing down a single target.)
+THEME: ??? (Focus on long term recovery after chasing down a single target.)
 
-### Level 1: Menacing Presence? Putrid Habit?
+### Level 1: Thrill of the Chase?
 **Prerequisite:** *Rage!*.<br>
-When you enter your Rage, choose any number of creatures within 10 paces of you. Provided a creature can see or hear you, it must make a Will Save against your Martial Might or be Frightened of you until your Rage ends.<br>
-When a creature that is Frightened this way regains its Actions, it may repeat the Save. On a success, it stops being Frightened of you.
+While your Rage is Active, you may move up to your Speed before acting? Whenever you maintain your Rage, you can move up to twice your Speed as part of the same Action? (DETAILS? PHRASING? - Follow prey around)
 
-### Level 1: Thrill of the Hunt/Kill?
+### Level 1: Taste for Blood
 Whenever you make a Martial Melee Attack against a creature with fewer HP than its Maximum HP, you may roll a d4 and add it to your total.
 
-### Level 2: Smell Their Fear?
-Move and Attack on your turn? (DETAILS)?
+### Level 2: Corner Prey?
+When a creature from within your Reach moves out of your Reach, you can use 1 Action to move to the space they left and make a Sudden Strike against it?
 
 ### Level 3: Heart of the Enemy
-You can spend 1 minute eating a vital organ of a creature that's been dead for no longer than 1 hour to regain HP equal to your Maximum HP. Any excess healing gained this way becomes Temporary HP.<br>
+You can spend a Minute eating a vital organ of a creature that's been dead for no longer than an Hour to regain HP equal to your Maximum HP. Any excess healing gained this way becomes Temporary HP.<br>
 Once you've gained any HP this way, you can't do so again until you've finished a Long Rest.
 
-### Level 4: Ruthless Chase?
-When a creature from within your Reach moves out of your Reach, you can use 1 Action to move to the space they left and make a Sudden Strike against it? (EARLIER?)
+### Level 4: ???
+???
 
-### Level 5: Spirit of the Slain?
-**Prerequisite:** *Heart of your Enemy*?<br>
+### Level 5: Spirit of the Slain
+**Prerequisite:** *Heart of the Enemy*?<br>
 Gain necromancy-esk abilities when you use *Heart of your Enemy* (DETAILS???)
 
 ## Barbarian Subclass: The Juggernaut's Path

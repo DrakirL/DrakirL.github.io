@@ -23,7 +23,7 @@ Paragons of talent exploring all kinds of fields in all kinds of ways. <br>
 ## Starting Talents
 + *The Art of Magic*
 + *Inspiring Flair*
-+ *Versatile Virtuoso*
++ *Adaptability*, ignoring its prerequisite
 
 ## Starting Equipment
 + A Simple Melee Weapon of your choice.
@@ -81,9 +81,10 @@ After doing so, you can't do so again until you've regained your Actions.
 Learn one new Spell.<br>
 Your Help Die is now a d12.
 
-### Level 5: "Improvise"?
+### Level 5: Versatile Virtuoso
+**Prerequisite:** You've cast 3 different Spells before; one Arcane, one Divine, and one Primal.<br>
 On your turn, you can call any Spell you don't know to mind and cast it as if you knew it.<br>
-After casting a Spell this way, you can't do so again until you've finished a Long Rest.
+After casting a Spell this way, you can't do so again until you've finished a Rest.
 
 ## Bard Subclass: College of Eloquence
 THEME: To excert your will as magic is the truest form of art. Some restrict themselves to one genre, but a broader understanding of what art *is*, will build the foundation for true greatness.

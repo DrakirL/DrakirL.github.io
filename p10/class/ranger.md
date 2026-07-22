@@ -23,14 +23,13 @@ Ruthless hunters that could track down any foe to the edge of the earth. <br>
 ## Starting Talents
 + *Ranger's Mark*
 + *Trailblazer*
-+ *Fighting Style*
++ *Fighting Style*, ignoring its prerequisite
 
 ## Starting Equipment
 + A Simple Melee Weapon of your choice.
 + An Advanced Range Weapon of your choice.
 + A quiver containing 20 pieces of ammunition of your choice.
 + Hide Armor.
-+ An animal companion?
 
 ## Ranger Class Talents
 These are the Talents accessible to the Ranger Class.
@@ -65,7 +64,7 @@ d4 | d6 | d8 | d10 | d12
 
 ### Level 1: Trailblazer
 Provided you are nor Encumbered or Burdened whilst travelling, you can do one of the following things as part of your journey:
-+ Focus on finding the least cumbersome route, letting party ignore the effects of Difficult Terrain as you're travelling through it.
++ Focus on finding the least cumbersome route, letting your party ignore the effects of Difficult Terrain as you're travelling through it.
 + Properly preparing for the outside conditions, granting yourself and up to two other members of your party Advantage on any Test of Endurance made to avoid gaining Exhaustion.
 + Partaking in an Activity no longer than 1 hour. *(Scouting, Foraging, or Researching are suggested, as they would make sense in any outdoors environment and/or on any journey towards a specific destination.)*
 
@@ -80,14 +79,14 @@ Provided you are not Encumbered or Burdened, you gain the following benefits:
 Choose one individual creature to be your Priority Target. You can use its name (or at least a name you've chosen for it) as though it was Training.<br>
 Upon finishing a Rest, you may select a different creature as your Priority Target. You can only have one Priority Target at a time.<br>
 *To clarify, you don't have to know a creature's name. As long as you and the GM know what individual you're referring to, it's all good. The point is that only one individual creature is affected.*<br>
-*NOTE: Having training means you can gain Advantage on Tests of Skill, which excludes Attacks and Saves, where the training is relevant. The Test you make as part of your Ranger's Mark feature is neither an Attack or Save, and training would help when trying to spot a creature's weak points. Hint, hint*<br>
+*NOTE: Having training means you can gain Advantage on Tests of Skill, excluding Attacks and Saves, where the training is relevant. The Test you make as part of your Ranger's Mark feature is neither an Attack or Save, and training would help when trying to spot a creature's weak points. Hint, hint...*<br>
 
-### Level 2: Survival of the Fittest
+### Level 2: Survivalist's Grit
 **Prerequisite:** *Trailblazer*.<br>
 Upon finishing a Rest while Exhausted, you still regain HP as normal.<br>
 Upon finishing a Rest while not Exhausted, you regain twice as much HP.
 
-### Level 3: Target Locked?
+### Level 3: Snap Judgement
 **Prerequisite:** *Ranger's Mark*.<br>
 After you successfully Mark a creature with your *Ranger's Mark*, you can regain 1 used Action.
 
@@ -98,33 +97,33 @@ If you can detect a target with this Blindsight, no attack you make against it c
 ### Level 5: Lethal Precision
 **Prerequisite:** *Ranger's Mark*.<br>
 Whenever you would roll your Mark die, you may roll it twice and choose which result to use.<br>
-In addition, your Concentration on your *Ranger's Mark* cannot be broken by damage.
+In addition, your Concentration on your *Ranger's Mark* can't be broken by damage.
 
 ## Ranger Subclass: Beastmaster
 THEME: You have a trusted animal by your side, and it is as much of a trained combatant and explorer as you are.
 
 ### Inherent Properties
-+ **Animal Companion:** You can tame Beasts with an untamed Level no higher than 1. While tamed, its Level becomes equal to yours. (PHRASING? DETAILS?)
++ **Animal Companion:** You can tame Beasts with an untamed Level no higher than 1. While tamed, it counts as your Companion, and its Level becomes equal to yours. (PHRASING? DETAILS?) You can have no more than 1 Companion at a time.
 
-### Level 1: Ferocious Ally?
-When either you or your Companion hits a creature within the other's Reach with an Attack, the other can make a single Martial Attack against that creature. (PHRASING?)
-After doing so, you can't do so again until you've regained your Actions?
+### Level 1: Loyal Friends
+When an ally entirely within your reach takes damage, you can use 1 Action to halve the incoming damage. Doing so causes the damage to be dealt to you as well.<br>
+Your Companion also has this ability.
 
-### Level 1: Loyal Friend
-Both you and your Companion gains the following ability:
-+ When an ally that is entirely within your reach takes damage, you can use 1 Action to reduce that damage by half by taking it in their stead. (PHRASING?)
+### Level 1: Team Tactics
+Provided your Companion isn't Blinded, Deafened, or Incapacitated, it has one of the following abilities of your choice:
 
-### Level 2: Encourange Frenzy? Let Loose?
-???
-
-### Level 3: Team Tactics?
-You gain one of the following benefits of your choice:
-
-#### Guardian
-When a creature entirely within your Companion's Reach makes an Attack against you, that attack gains Disadvantage.
+#### Protector
+When a creature entirely within your Companion's Reach makes an Attack against a target other than your Companion, it can impose Disadvantage on that Attack.
 
 #### Pursuer
-When you make an Attack against a creature entirely within your Companion's Reach, that Attack gains Advantage.
+When you make an Attack against a creature entirely within your Companion's Reach, it can grant Advantage to that Attack.
+
+### Level 2: Ferocious Allies
+When either you or your Companion hits a creature with a Martial Attack, the other can make a single Martial Attack against the same creature, if able. (PHRASING?)
+After doing so, neither you or your Companion can do so again until you've regained your Actions.
+
+### Level 3: Let Loose?
+???
 
 ### Level 4: ???
 ???

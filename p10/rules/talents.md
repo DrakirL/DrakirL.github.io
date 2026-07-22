@@ -74,7 +74,7 @@ You can use 1 Action on your turn to make up to 2 Martial Attacks, provided each
 After doing so, you can't do so again until you've regained your Actions.
 
 #### Mighty Strikes
-When you make a Martial Attack properly using a weapon wielded in both hands, you can roll a d10 add it to your total.<br>
+When you make a Martial Attack properly using a weapon wielded in both hands, you can roll a d8 and add it to your total.<br>
 After doing so, you can't do so again until you've regained your Actions.
 
 #### Sword and Board
@@ -83,7 +83,7 @@ After doing so, you can't do so again until you've regained your Actions.
 
 ### Warrior's Spirit
 **Prerequisite:** Class Group (Warrior).<br>
-When you take Physical damage during an Action Scene, you can choose to lose MP instead of HP.
+When you take Physical damage during an Action Scene, you can choose to lose MP instead of HP. (PHRASING?)
 
 ### Professional Efficacy
 **Prerequisite:** Class Group (Expert).<br>
@@ -92,17 +92,18 @@ Your Skill Bonus is now equal to 2 + your Level.
 ### Area of Expertise *(Repeatable)*
 **Prerequisite:** Class Group (Expert).<br>
 Mark one Training you have as an Expertise.<br>
-When you make a Test that uses Training you've marked as Expertise, you roll one additional d20 and use the highest result from among them.
+When you make a Test that uses Training you've marked as Expertise, you roll one additional d20 and use the highest result from among all d20s rolled.<br>
+*NOTE: Since "making a Test that uses training" grants it advantage, the effect of this is that you roll 2 d20s with disadvantage, and 3 otherwise.*
 
-### Mana Reserves?
+### Sage's Power
 **Prerequisite:** Class Group (Mage).<br>
-When you begin to cast a Spell, you can gain Excess MP equal to your Mana Spend Limit. You can only spend the MP gained this way on that casting. (PHRASING?)<br>
-After you've done so, you can't do so again until you've finished a Rest.
+As you cast a Spell you know, you can gain Excess MP equal to half your Mana Spend Limit (no less than 1). The Temporary MP gained this way may only be spent on that casting.<br>
+After you've done so, you can't do so again until you've either finished a Rest or entered a new Action Scene.
 
-### Versatile Virtuoso
+### Adaptability
 **Prerequisite:** Class Group (Mage).<br>
-Learn 1 Spell of your choice and mark it as your Versatile Spell.<br>
-Upon finishing a Rest, you may replace your Versatile Spell with any other Spell you don't already know.
+Learn 1 Spell of your choice and mark it as your Adaptable Spell.<br>
+Upon finishing a Rest, you may replace your Adaptable Spell with any other Spell you don't already know.
 
 ## Level 2
 Moving on up in the world! At this Level, Talents are generally meant to let you enter and capitalize on a specific niche you're already fit for.
@@ -160,7 +161,7 @@ Whilst on Death's Door, you can use 1 Action to make a Difficulty 10 Test of End
 ### Focused?
 **Prerequisite:** MP Bonus (3+).<br>
 Reduce your Standard Stress by 2.<br>
-Whilst maintaining Concentration, you can use 1 Action to make a Test of Intuition/Authority? and reduce your current Stress by 1*, down to your Starting Stress? (ACCEPTABLE?)
+Whilst maintaining Concentration, you can use 1 Action to make a Test of Intuition? and reduce your Active Stress by 1*, down to your Starting Stress? (ACCEPTABLE?)
 
 ### Controlled Chaos
 **Prerequisite:** You've caused a *Wild Magic Surge* before.
@@ -182,13 +183,13 @@ Increase one of your attributes by 2, up to 7?
 ### Irresistable Offence
 **Prerequisite:** Either Strength (5+) or Agility (5+).<br>
 (THEME?), giving you the following benefits:
-+ Any Physical damage you deal with a Martial Attack ignores Resistance?
++ Any Physical damage you deal to a creature with a Martial Attack ignores Resistance.
 + If you roll a 20 on the d20 when making a Martial Attack, you may add a bonus equal to the Attribute used to make the Attack to any Physical damage it deals.
 
-### Arcane Omnipotence?
+### Arcane Potentiality
 **Prerequisite:** Proficiency (Arcane Focus).<br>
 Learn the *Wish* Spell. If you already knew it, learn another Arcane Spell.<br>
-Provided you are not affected by *Wish Fatigue?*, you can cast *Wish* without spending any MP.
+Provided you are not affected by *Wish Fatigue?*, you can cast *Wish* without using a Focus, spending any MP, or providing any materials.
 
 ### Divine Favor
 **Prerequisite:** Proficiency (Divine Focus).<br>
@@ -202,19 +203,19 @@ You can use them in the following ways:
 During a Rest, you can reaffirm your convictions through prayer, meditation, or some other form of introspection.<br>
 Upon finishing the Rest, you can regain one of your spent Favor Dice. If it was a Long Rest, you can regain them all.
 
-### Primal Connection?
+### Primal Bond
 **Prerequisite:** Proficiency (Primal Focus).<br>
 Learn 5 Primal Spells.<br>
-When you cast a Primal Spell you know, you can summon any materials it requires to your hands as you cast it.
+When you attempt to cast a Primal Spell you know, you may summon any materials it requires to be cast as you cast it. Whether the casting succeeds or not, any materials summoned this way disappear as it resolves and can't be used for anything else.
 
 ### Built Different?
 **Prerequisite:** Class Group (Warrior).<br>
 Your maximum HP is doubled.
 
-### Preparation Time? Fast Actor?
+### Prep-Time?
 **Prerequisite:** Class Group (Expert).<br>
 Provided you aren't Incapacitated or on Death's Door when an Action Scene starts, you can take an extra turn before the start of the first Round.
 
-### Beyond the Possible? Unmitigated Power?
-**Prerequisite:** Class Group (Mage)? Mana Reserves?<br>
-When you use *Mana Reserves* on a Spell, you can ignore your Mana Spend Limit for that casting. (PHRASING?)<br>
+### Limit Breaker?
+**Prerequisite:** Class Group (Mage).<br>
+As you cast a Spell you know, you can spend any amount of MP on that casting. If you successfully spend an amount greater than your Mana Spend Limit this way, you can't cast that Spell again until you've finished a Rest.

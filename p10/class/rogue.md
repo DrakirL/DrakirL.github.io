@@ -15,7 +15,7 @@ Conniving experts that can find and exploit any weakness in a foe or their plans
 + **Focus:** None.
 
 ## Starting Knowledge
-+ **Skills:** Four of the following: Athletics, Guts, Acrobatics, Handling, Finesse, Stealth, Performance, Suggestion, Crafting, Investigation, Lore, Medicine.
++ **Skills:** Four of the following: Athletics, Guts, Acrobatics, Finesse, Handling, Stealth, Performance, Suggestion, Crafting, Investigation, Medicine.
 + **Languages:** Two common.
 + **Training:** One occupation. One gaming set. One vehicle.
 + **Spells:** None.
@@ -23,7 +23,7 @@ Conniving experts that can find and exploit any weakness in a foe or their plans
 ## Starting Talents
 + *Sneak Attack!*
 + *Opportunist*
-+ *Multitasking*
++ *Multitasking*, ignoring its Level
 
 ## Starting Equipment
 + A Simple Melee Weapon of your choice.
@@ -59,7 +59,7 @@ When you hit a creature with a Martial Attack that was made with Advantage and w
 After doing so, you can't do so against the same creature again until you've entered a new Action Scene.
 
 ### Level 1: Opportunist
-Whenever you make a Martial Attack against a creature, you can do so with Advantage, provided that at least one of the following conditions is being met:
+Whenever you make a Martial Attack against a creature, you can do so with Advantage, provided at least one of the following conditions is being met:
  + The targeted creature is Downed.
  + The targeted creature is Grappled.
  + The targeted creature was unaware of your position.
@@ -83,6 +83,7 @@ When you make a Save against taking damage, you can use 1 Action to instead take
 Provided you aren't Blinded, Deafened, or Incapacitated, no Attack made against you can be made with Advantage.
 
 ### Level 5: Stroke of Luck
+**Prerequisite:** You've rolled a natural 20 before?<br>
 When you make Test, you may choose to treat the d20 as if it had rolled a 20.<br>
 After doing so, you can't do so again until you've finished a Rest.
 
