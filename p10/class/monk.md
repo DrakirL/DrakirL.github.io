@@ -9,7 +9,7 @@
 + **MP Bonus:** 3
 
 ## Starting Proficiencies
-+ **Weapons:** Simple Melee. Specific (Darts/Shuriken?).
++ **Weapons:** Simple Melee. Specific (Dart).
 + **Armor:** None.
 + **Shields:** None.
 + **Focus:** None.
@@ -23,6 +23,7 @@
 ## Starting Talents
 + *Martial Arts*
 + *Magic Discipline*
++ *Deflection*
 + Either *Parkour* or *Monastic Tradition*
 
 ## Starting Equipment
@@ -33,7 +34,7 @@
 These are the Talents accessible to the Monk Class.
 
 ### Level 1: Monastic Tradition
-Choose a Monk Subclass. You may count each Talent listed under it count as a Monk Class Talent.<br>
+Choose a Monk Subclass. Each Talent listed under it counts as a Monk Class Talent for you for you.<br>
 Your options are the following:
 + Way of Clear Minds
 + Way of the Drunken Fist
@@ -46,35 +47,55 @@ Your options are the following:
 + Way of the Sun Soul
 + Way of Truth
 + Way of the Void
-#### <br>
 
 Pick a Level 1 Talent from your chosen Monk Subclass.
 
 ### Level 1: Martial Arts
-Through the understanding and control you have over your physical body, you gain the following benefits:
+Through the understanding and control you have of your physical body, you gain the following benefits:
 + Your Improvised Martial Attacks inherently have the "*Off-Handed*" property.
 + Your Improvised Martial Attacks can have the "*Reach (X)*" or "*Thrown (X)*" properties, provided you make the Attack using a weapon with those properties and are Proficient with that weapon.
 + You can make an off-handed Attack after taking any type of Action on your turn, provided the Attack is Improvised.
-+ You can make any number of off-handed attacks on your turn, provided they are all Improvised.
-#### <br>
-
-If Monk is your Main Class, you also gain the *Deflection* talent?
++ You can make any number of off-handed attacks on each of your turns, provided they are all Improvised. No more than one extra attack per Action (PHRASING?).
 
 ### Level 1: Magic Discipline
-Perception equal to Sentience? Protection equal to Perception? (PHRASING???)<br>
-Through the understanding and control you have over your spiritual self, granting you the following abilities:
+Through the understanding and control you have of the unseen energies flowing through you and the world, you can Attune to certain things that others can't.<br>
+Learn two of the special Attunment options listed below.<br>
+If Monk is your Main Class, you gain the *Attune to Self* option in addition to two others.<br><br>
 
-#### Stance of the Mountain
-When you take the Brace Action, you can spend 1 MP to double the total bonus granted to you. If you do so, you also gain Temporary HP equal to that bonus.
+Attuning to anything other than a magic item requires intent focus, either by using the Attune Action and spending 1 MP or by spending an Hour actively meditating.<br>
+You can't unattune any Attunements made this way normally. Instead, they break when you finish a Rest.
 
-#### Step of the Wind
-When you take the Move Action, you can spend 1 MP to double the total movement granted to you. If you do so, that movement is unaffected by Difficult Terrain.
+#### Attune to Self
+You can attune to yourself. Whilst attuned this way, you gain the following benefits:
++ You can gain Perception equal to your Will.
++ You can gain Protection equal to your Perception.
+
+#### Attune to Being
+You can attune to another creature within your Reach. Whilst attuned in this way, you gain the following benefits:
++ You experience the emotions felt by a creature you are attuned to.
++ You gain Advantage on any Test of Skill you make to influence a creature you are attuned to.
++ You know the direction towards the location of the creature you are attuned to, provided it is within "the current league/area" (PHRASING? DETAILS?) and on the same plane of existance.
+
+#### Attune to Surroundings
+You can the environment of "the current league/area" (PHRASING? DETAILS?). Upon attuning this way, you recieve a vision of an event that recently happened and/or is currently happening within the area, of the GM's choice.
+
+#### Attune to Object
+You can attune to a non-magical object, whether natural or artificial. Upon attuning this way, choose one of the following options:
++ If the object once had an owner that used it for hours and days, you recieve a vision of the last owner before yourself.
++ If the object was once used by another creature, you experience the emotions of the last person who held it, at the time they did.
++ If the object has been moved, you learn the direction of its last location. (PHRASING? DETAILS?)
++ You imbue a message that can be conveyed in under a Minute into the object. The next person who attunes with this object recieves the message.
++ When you make a Test of Skill using the object for an intended purpose, you can break your Attunement to it to reroll it.
+
+#### Attune to Remnant
+You can attune to the dead remains of a creature. Upon attuning this way, you recieve a vision of an event the creature experienced in life and/or when the creature died, of the GM's choice.
 
 ### Level 1: Deflection
-When you are targeted by a Martial Attack, you can use 1 Action to Block against it using 2d4 (PHRASING?).<br>
-If an Attack you Block this way ends up missing you, you may select a new valid target and retry it. (PHRASING?)<br>
-A Melee Attack redirected this way is aimed from the original attacker's position using its Reach.<br>
-A Range Attack redirected this way is aimed from your position using your Throwing Range.<br>
+**Prerequisite:** *Martial Arts*<br>
+When you are targeted by a Martial Attack, you can take the Block Reaction using an empty hand to catch the incoming Attack.<br>
+After Blocking this way, you may also make an off-handed Attack of the same type as the blocked attack (Melee or Range).<br>
+A Melee Attack made this way must target the original attacker. If the Attacker is not within your Reach, you treat it at though it were.<br>
+A Range Attack made this way must be made by throwing an object that you caught with the Block.
 
 ### Level 1: Parkour
 Provided you are wearing no armor, you gain the following benefits:
@@ -82,30 +103,46 @@ Provided you are wearing no armor, you gain the following benefits:
 + You can run across liquid surfaces, only starting to sink once your movement ends.
 + You can run up solid vertical surfaces, only starting to fall once your movement ends.
 + You can use your Walk Speed whilst airborne, falling 1 pace for every 1 pace you move horizontally.
-+ When you would take falling damage, you can make a Test of Acrobatics (Difficulty = 10 + the distance fallen) to reduce the damage you take by 1*.
++ When you would take damage from falling, you can make a Test of Acrobatics (Difficulty = 10 + the distance fallen) to reduce the damage you take by 1*.
 
-### Level 2: Purity of Body
-**Prerequisite:** *Magic Discipline*.<br>
-When you would become Poisoned or Stunned, you can spend 1 MP to prevent the Condition.<br>
-Increase your Toxic Resistance by 2.
+### Level 2: Peak Performance
+Provided you are have no Exhaustion, you can use the following abilities:
 
-### Level 3: Stillness of Mind
-**Prerequisite:** *Magic Discipline*.<br>
-When you would become Charmed and Frightened, you can spend 1 MP to prevent the Condition.<br>
-Increase your Psychic Resistance by 2.
+#### Stance of the Mountain
+When you take the Brace Action, you can spend 1 MP to double the total bonus granted to you. If you do so, you also gain Temporary HP equal to that bonus.
 
-### Level 4: Freedom of Spirit
-**Prerequisite:** *Magic Discipline*?<br>
-Ki Feature: Works like the special Action granted by an *Astral Projection* spell: <br>
-Become Invisible, take halved damage, and able to planeshift. (DETAILS? PHRASING?)
+#### Step of the Wind
+When you take the Move Action, you can spend 1 MP to double the total movement granted to you. If you do so, that movement is unaffected by Difficult Terrain.
+
+### Level 3: Body and Mind
+**Prerequisite:** You've Attuned to yourself before.<br>
+If you are Attuned to yourself, the Difficulty of any Test of Endurance you make to avoid gaining Exhaustion is reduced by 5.
+<br><br>
+
+In addition, you can break your attunement to yourself at any point to remove one of the following conditions from yourself: Charmed, Frightened, Poisoned, or Stunned. 
+
+### Level 4: Spiritual Substance
+**Prerequisite:** *Peak Performance*<br>
+Provided you are have no Exhaustion, you can use the following abilities:
+
+#### Overcome with Excellence
+When you would fail a Save, you can spend 1 MP to reroll it with Advantage. When you do so, you must use the new roll.
+
+#### Strike with Certainty
+When you would miss with a Martial Attack, you can spend 1 MP to reroll it with Advantage. When you do so, you must use the new roll.
 
 ### Level 5: Perfect Self
-**Prerequisite:** *Magic Discipline*?<br>
-You are immune to all Spiritual damage?<br>
-In addition, you no longer need to eat, drink, or sleep.
+**Prerequisite:** You've Attuned to yourself before.<br>
+During a Rest, you can meditate deeply to control of the energies flowing through you and forces binding your being to the world.<br>
+Upon finishin the Rest, you can choose to maintain any number of Attunments that would otherwise be broken by the Rest and forcefully break any number of Attunements that you can't unattune normally. Then, you may choose one of the following benefits for each Shift the Rest lasted:
++ You regain 1 HP and 1 MP.
++ Your Exhaustion is reduced by 1.
 
 ## Monk Subclass: Way of Clear Minds
 THEME: ???
+
+### Level 1: ???
+Whenever you would be able to make an Improvised Martial Attack, you may instead increase your Brace Bonus by 1?
 
 ## Monk Subclass: Way of the Drunken Fist
 THEME: ???
@@ -132,31 +169,32 @@ You can use 1 Action on your turn to make up to 4 Improvised Martial Attacks, pr
 ## Monk Subclass: Way of the Open Palm
 THEME: ???
 
-### Level 1: Centered Breath? Breathing Technique?
-You can use 3 Actions on your turn to take a deep breath and regain HP equal to half your Maximum HP.<br>
-Once you've done so, you can't do so again until you've finished a Long Rest.
+### Level 1: Open Palm Technique?
+You can use 1 Action on your turn to make a single Improvised Martial Melee Attack against a creature using an empty hand. On a hit, you may increase the Degree of Success for that attack by 2.
 
-### Level 1: Mark of the Palm?
-You can use 1 Action on your turn to make an Improvised Strike against a creature within your Reach. On a hit, increase the Degree of Success for that Attack by 1 and add a Mark that it must bear for a minute.<br>
-You add a +1 bonus to any Martial Attack you make against a creature bearing at least one Mark.<br>
-Whenever you hit a creature within your Reach with an Improvised Strike and that creature already bears at least one Mark, you can remove any number of Marks to push that creature 1 pace directly away from you for each removed Mark. A creature moved this way will also fall down where it lands.
+### Level 1: Fists of Focus
+**Prerequisite:** *Martial Arts*, *Magic Discipline*.<br>
+When you hit a creature with an Improvised Martial Melee Attack using an empty hand, you may spend 1 MP to Attune to that creature until the next Shift.<br>
+Whenever you make a Martial Attack against a creature you are Attuned to, you add a +1 bonus to your roll.<br><br>
+
+When you hit a creature you are Attuned to with an Improvised Martial Melee Attack, you can break the Attunement to force that creature to make a Strength Save against your Martial Might. On a failed Save, it is pushed up to X paces away from you, where X is 2 times the Attack's Degree of Success, and knocked down in its new space. On a success, it is pushed half as far and isn't knocked down.
 
 ### Level 2: Energy Block
-**Prerequisite:** *Mark of the Palm*.<br>
-You can use 1 Action at any time and remove one Mark from a creature to send a shock though its system, which will Interrupt it. (PHRASING?)<br>
-The affected creature must also make a Strength Save against your Martial Might. On a failed Save, it is Stunned until after it would regain its Actions.
+**Prerequisite:** *Fists of Focus*.<br>
+You can use 1 Action and break your Attunement to a creature at any time, sending a shock though its system, which will Interrupt it. (PHRASING?)<br>
+The affected creature must also make a Strength Save against your Martial Might. On a failed Save, it is Stunned until after the end of its turn.
 
-### Level 3: ???
-*Many reactions?
+### Level 3: Centering Breath? Wholeness of Body?
+You can use 3 Actions on your turn to take a deep breath and regain HP equal to half your Maximum HP.<br>
+After doing so, you can't do so again until you've finished a Long Rest.
 
 ### Level 4: ???
 ???
 
-### Level 5: Deathblow? Touch of Finality?
-**Prerequisite:** *Mark of the Palm*.<br>
-You can use 3 Actions at any time and remove all Marks from a creature bearing at least one to cause violent vibrations from deep within, which will Interrupt it. (PHRASING?)<br>
-The affected creature must also make a Strength Save against your Martial Might, taking Sonic damage equal to its current HP on a failed Save, or half as much on a success.<br>
-A creature gains Advantage on its Save if only one Mark was removed this way, but Disadvantage if 3 or more Marks were removed this way.
+### Level 5: Touch of Finality
+**Prerequisite:** *Fists of Focus*.<br>
+You can use 3 Actions on your turn and break your Attunement to a creature to cause a surge of terrible vibrations to erupt through its body.<br>
+The affected creature must make a Strength Save against your Martial Might, taking Sonic damage equal to its current HP on a failed Save, or half as much on a success.
 
 ## Monk Subclass: Way of the Kensei
 THEME: ???
@@ -203,7 +241,7 @@ If a Discipline forces another creature to make a Save, use your Magic Might as 
 ???
 
 ### Level 5: Cloak of Chaos?
-You can cast any one of the following Spells as though you knew it and without using a Focus: Investiture of Ice, Investiture of Flame, Investiture of Stone, Investiture of Wind.<br>
+You can cast any one of the following Spells as though you knew it and without using a Focus: Investiture of Flame, Investiture of Ice, Investiture of Stone, Investiture of Wind.<br>
 When you cast a Spell this way, its Base Cost is 0 and you cannot be Interrupted.<br>
 After you cast a spell this way, you can't do so again until you've finished a Rest.
 

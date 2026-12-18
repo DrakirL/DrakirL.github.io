@@ -71,21 +71,21 @@ You gain one of the following benefits of your choice:
 
 #### Dual Wielding
 You can use 1 Action on your turn to make up to 2 Martial Attacks, provided each attack properly uses a different weapon you're already wielding.<br>
-After doing so, you can't do so again until you've regained your Actions.
+After doing so, you can't do so again until the end of your turn.
 
 #### Mighty Strikes
-When you make a Martial Attack properly using a weapon wielded in both hands, you can roll a d8 and add it to your total.<br>
-After doing so, you can't do so again until you've regained your Actions.
+When you make a Martial Attack properly using a weapon you're wielding with both hands, you can roll a d8 and add it to your total.<br>
+After doing so, you can't do so again until the end of your turn.
 
 #### Sword and Board
 After you Block against an Attack, you can regain 1 used Action.<br>
-After doing so, you can't do so again until you've regained your Actions.
+After doing so, you can't do so again until the end of your turn.
 
 ### Warrior's Spirit
 **Prerequisite:** Class Group (Warrior).<br>
-When you take Physical damage during an Action Scene, you can choose to lose MP instead of HP. (PHRASING?)
+When you take Physical damage, you can choose to lose MP instead of HP. (PHRASING?)
 
-### Professional Efficacy
+### Professional's Efficacy
 **Prerequisite:** Class Group (Expert).<br>
 Your Skill Bonus is now equal to 2 + your Level.
 
@@ -97,8 +97,9 @@ When you make a Test that uses Training you've marked as Expertise, you roll one
 
 ### Sage's Power
 **Prerequisite:** Class Group (Mage).<br>
-As you cast a Spell you know, you can gain Excess MP equal to half your Mana Spend Limit (no less than 1). The Temporary MP gained this way may only be spent on that casting.<br>
-After you've done so, you can't do so again until you've either finished a Rest or entered a new Action Scene.
+As you cast a Spell you know, you can gain Excess MP equal to half your Mana Spend Limit (no less than 1). The Excess MP gained this way may only be spent on that casting.<br>
+Any HP that would be restored by the Spell becomes Temporary HP.<br>
+After gaining Excess MP this way, you can't do so again until the next Shift.
 
 ### Adaptability
 **Prerequisite:** Class Group (Mage).<br>
@@ -110,23 +111,19 @@ Moving on up in the world! At this Level, Talents are generally meant to let you
 
 ### Crusher
 **Prerequisite:** You've dealt 5 or more Crushing damage with a Martial Attack before.<br>
-When you deal 5 or more Crushing damage to a creature with a Martial Attack, that creature loses 1 Action.
+When you deal 5 or more Crushing damage to a creature with a Martial Attack, that creature wastes one of its available Actions.
 
 ### Slasher
 **Prerequisite:** You've dealt 5 or more Slashing damage with a Martial Attack before.<br>
-When you deal 5 or more Slashing damage to a creature with a Martial Attack, that creature's speeds are halved until it regains its Actions.
+When you deal 5 or more Slashing damage to a creature with a Martial Attack, increase that damage by 3.
 
 ### Piercer
 **Prerequisite:** You've dealt 5 or more Piercing damage with a Martial Attack before.<br>
-When you deal 5 or more Piercing damage to a creature with a Martial Attack, increase that damage by 2.
+When you deal 5 or more Piercing damage to a creature with a Martial Attack, it gains 1 Exhaustion.
 
-### Light Armor Master?
-**Prerequisite:** Proficiency (Light Armor).
-???
-
-### Heavy Armor Master?
-**Prerequisite:** Proficiency (Heavy Armor).
-Any Resistance against Physical damage granted to your by the armor you're wearing is increased by 1. (PHRASING? DETAILS? More/other? Restrictive reduction?)
+### Elemental Adept
+**Prerequisite:** You've dealt 5 or more Elemental damage to a single target before.<br>
+Choose an Elemental damage type. When you deal damage of that type to a creature, it lingers. At the end of its turn, it makes a Strength Save. On a failed Save, it takes 1d4 damage. On a success, it takes half as much and the lingering stops. (DETAILS? PHRASING?)
 
 ### Sharpshooter
 **Prerequisite:** Proficiency (Advanced Range Weapons).<br>
@@ -144,7 +141,7 @@ When you make a Martial Range Attack properly using a weapon on your turn, you c
 
 ### Multitasking
 **Prerequisite:** Class Group (Expert).<br>
-Provided you are not Encumbered or Burdened during an Action Scene, you have an additional Action each round.
+Provided you are not Encumbered or Burdened, you have an additional Action each round during Action Scenes.
 
 ### ???
 **Prerequisite:** Class Group (Mage).<br>
@@ -153,6 +150,14 @@ Provided you are not Encumbered or Burdened during an Action Scene, you have an 
 ## Level 3
 "Power Spike"?
 
+### Light Armor Master?
+**Prerequisite:** Proficiency (Light Armor).
+Any Protection granted to you by non-Cumbersome armor you're wearing is increased by 1. (PHRASING? More?)
+
+### Heavy Armor Master?
+**Prerequisite:** Proficiency (Heavy Armor).
+Any Resistance against Physical damage granted to your by the armor you're wearing is increased by 1. (PHRASING? More, like Cumbersome reduction?)
+
 ### Durable?
 **Prerequisite:** HP Bonus (3+).<br>
 Raise your Death Threshold by 2.<br>
@@ -160,7 +165,7 @@ Whilst on Death's Door, you can use 1 Action to make a Difficulty 10 Test of End
 
 ### Focused?
 **Prerequisite:** MP Bonus (3+).<br>
-Reduce your Standard Stress by 2.<br>
+Lower your Standard Stress by 2.<br>
 Whilst maintaining Concentration, you can use 1 Action to make a Test of Intuition? and reduce your Active Stress by 1*, down to your Starting Stress? (ACCEPTABLE?)
 
 ### Controlled Chaos
@@ -198,7 +203,6 @@ You can use them in the following ways:
 + You can use 1 Action on your turn and spend one Favor Die to roll it and restore HP to a creature no further than 1 space outside your Reach equal to the result.
 + You can use 1 Action on your turn and spend one Favor Die to force one creature no further than 1 space outside your Reach to make a Will Save against your Magic Might. Roll the spent Favor Die. The targeted creature takes either Radiant or Umbral damage (your choice) equal to the result on a failed save, or half as much on a success.
 + When you make a Test, you can spend one Favor Die to roll it and add the result to your total.
-#### <br>
 
 During a Rest, you can reaffirm your convictions through prayer, meditation, or some other form of introspection.<br>
 Upon finishing the Rest, you can regain one of your spent Favor Dice. If it was a Long Rest, you can regain them all.
@@ -218,4 +222,4 @@ Provided you aren't Incapacitated or on Death's Door when an Action Scene starts
 
 ### Limit Breaker?
 **Prerequisite:** Class Group (Mage).<br>
-As you cast a Spell you know, you can spend any amount of MP on that casting. If you successfully spend an amount greater than your Mana Spend Limit this way, you can't cast that Spell again until you've finished a Rest.
+As you cast a Spell you know, you can spend any amount of MP on that casting. If you successfully spend an amount greater than your Mana Spend Limit, you can't cast that Spell again until you've finished a Rest.

@@ -33,20 +33,19 @@ Wellsprings of magical potential in its purest form. <br>
 These are the Talents accessible to the Sorcerer Class.
 
 ### Level 1: Sorcerous Origin
-Choose a Sorcerer Subclass. You may count each Talent listed under it count as a Sorcerer Class Talent.<br>
+Choose a Sorcerer Subclass. Each talent listed under it counts as a Sorcerer Class Talent for you.<br>
 Your options are the following:
 + Abberrant Mind
++ Birthright
 + Chosen One
 + Constructed?
 + Deathtouched
 + Draconic Ancestry
 + Giant's Soul
 + Greenheart
-+ Imperial Birthright
 + Primordial Conduit
 + Runechild
 + Stormborn
-#### <br>
 
 Pick a Level 1 Talent from your chosen Sorcerer Subclass.
 
@@ -81,25 +80,25 @@ Increase your Maximum MP by 1.
 
 ### Level 2: Quickened Casting
 **Prerequisite:** You've cast a Spell without using a Focus before.<br>
-After you cast a Spell you know without using a Focus, you can regain 1 used Action.<br>
-After doing so, you can't do so again until you've either finished a Rest or entered a new Action Scene.
+After you successfully cast a Spell you know without using a Focus, you can regain 1 used Action.<br>
+After doing so, you can't do so again until the next Shift.
 
 ### Level 3: ???
 **Prerequisite:** You've cast a Spell without using a Focus before.<br>
 ???
 
-### Level 4: Overflowing Power?
+### Level 4: Overflow
 **Prerequisite:** You've cast a Spell without using a Focus before.<br>
 After you cast a Spell you know without using a Focus, you gain Excess MP equal to the amount of non-Excess MP you spent on it.
 
-### Level 5: Nexus of Power
+### Level 5: Nexus of Energy
 **Prerequisite:** Maximum MP (30+).<br>
 On your turn, you can gain X HP and X MP, where X is equal to half your Maximum MP.<br>
-If this brings you out of Death's Door, you regain any Actions that you had lost because of it. (PHRASING?)<br>
+If this brings you back from Death's Door, you regain any Actions that you had lost because of it. (PHRASING?)<br>
 If this brings you above your Maximum MP, you gain the excess as Excess MP. (PHRASING?)<br>
 After doing this, you can't do so again until you've finished a Long Rest.
 
-## Sorcerer Subclass: Imperial Birthright
+## Sorcerer Subclass: Birthright
 THEME: You've been gifted since birth. And so have your forefathers? ???
 
 ### Inherent Properties
@@ -112,7 +111,7 @@ When you cast the *Command* Spell, your order can be up to 3 words long, and a t
 ### Level 1: Majestic Presence?
 You can either Charm or Frighten a creature you socially interact with at no cost? (DETAILS? PHRASING?)
 "You can force it to make a Will Save against your Magic Might".
-"A creature that succeeds on this Save is immune to this effect for the rest of the day."
+"A creature that succeeds on this Save is immune to this effect for the until the next Shift."
 
 ### Level 2: ???
 ???
@@ -123,17 +122,17 @@ You can either Charm or Frighten a creature you socially interact with at no cos
 ### Level 4: ???
 ???
 
-### Level 5: Ancestral/Ancient Title? Great and Terrible?
+### Level 5: Royal Epithet
 Adopting a title befit a legendary monarch, your regalious aura can be felt by all creatures in your vicinity.<br>
 Choose one of the following benefits:
 
 #### The Saint
-When a creature targets you with an Attack or Spell, you can force it to make a Will Save against your Magic Might. On a failed save, the creature must choose a different target or forgo the effect (PHRASING?). On a successful save, the creature is immune to this effect for the day.<br>
+When a creature directly targets you with an Attack or Spell, you can force it to make a Will Save against your Magic Might. On a failed Save, the creature must choose a different target or forgo the effect (PHRASING?). On a successful Save, the creature is immune to this effect until the next Shift.<br>
 Creatures are aware of this effect before they target you.
 
 #### The Tyrant
 You are immune to the Charmed and Frightened conditions.<br>
-If a creature is either Charmed or Frightened of you, any Casting Test? you make against it gains Advantage, and any Save it makes against a Spell you cast gains Disadvantage.
+If a creature is either Charmed or Frightened of you, any Casting Test you make against it gains Advantage, and any Save it makes against a Spell you cast gains Disadvantage.
 
 ## Sorcerer Subclass: Runechild
 THEME: You're simply just gifted? or enhanced?

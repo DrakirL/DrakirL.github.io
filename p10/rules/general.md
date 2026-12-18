@@ -2,12 +2,11 @@
 The game is determined by the GM narrating consequences of the actions the player's decide their character should take. <br>
 If it is uncertain whether an attempted action should result in success or failure, a Test is made to determine the result.<br>
 To make a Test, first determine the Difficulty of the task being attempted as a value no higher than 35, often predetermined and noted on some involved character's sheet. <br>
-In cases where a value has not been determined, the GM can pick a value on the spot, typically 10, 15, or 20.<br>
-5 | 10 | 15 | 20 | 25 | 30 | 35 
-:---|:---|:---|:---|:---|:---|:---
-Trivial | Easy | Moderate | Challenging | Formidable | Legendary | Near Impossible
+In cases where a value has not been determined, the GM can pick a value on the spot, typically 10, 15, or 20.
 
-#### <br>
+5 | 10 | 15 | 20 | 25 | 30 | 35 
+:---: | :---: | :---: | :---: | :---: | :---: | :---:
+Trivial | Easy | Moderate | Challenging | Formidable | Legendary | Near Impossible
 
 Then, the creature being tested rolls a d20 and adds any relevant modifiers. If the total for the roll matches or exceeds the Difficulty, the attempt is a success. Otherwise, it's a failure. You can also decline to make Test without if so wish. Doing so counts as an automatic failure.<br>
 Because Tests are made when either a success or failure would be an acceptable outcome, rolling a natural 1 always counts as a failure and a natural 20 is always at least a Baseline Success?<br>

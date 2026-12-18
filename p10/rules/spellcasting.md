@@ -1,9 +1,10 @@
 
 # Spellcasting
-Spells are powerful and versatile abilities that can be learned inherently or found bound to enchanted objects. If a Spell forces a creature to make a Save, its Difficulty is equal to your Magic Might.
+Spells are powerful and versatile abilities that creatures can use through enchanted objects or.<br>
+If a Spell forces a creature to make a Save, its Difficulty is equal to the caster's Magic Might.
 
 ## Types of Spells
-Each spell belongs to at least one Spell List, broadly explaining what type of mages can utilize them, and one Spell School, broadly categorizing what it can do.<br><br>
+Each spell belongs to at least one Spell List, broadly explaining what types of mages can use them, and one Spell School, broadly categorizing what it can do.<br><br>
 
 Spell List | Focus | Description
 ---: | :--- | :---
@@ -11,7 +12,7 @@ Arcane | An Arcane focus is meticulously crafted using potent materials, ranging
 Divine | A Divine Focus is a symbol evoking the ideals of a higher being, often found depicted as part of some other equipment. | Divine Spells call on higher powers to do the work and tend towards being simple and direct.
 Primal | A Primal focus is a raw piece of potent material, often shaped to be used as equipment or accessories. | Primal Spells guide the world's natural flow of magic and tend towards being indirect and lasting.
 
-Spell Schools:<br>
+Spell Schools:
 + **Abjuration:** Relates to personal protection or warding off other magicks.
 + **Conjuration:** Relates to summoning or displacing creatures or objects.
 + **Divination:** Relates to gaining information or enabling communication.
@@ -23,27 +24,32 @@ Spell Schools:<br>
 
 For Example: *Spectral Weapon* belongs to the Conjuration Spell School, the Arcane Spell List, and the Divine Spell List. It can be correctly referred to as "A Conjuration Spell", "An Arcane Spell", "A Divine Conjuration Spell", and more!
 
-### Using a Focus
-???? (AFTER CASTING A SPELL, IT IS USED UP! REGAIN 1 USED UP SPELL PER REST, ALL ON LONG REST! FOCUSES PREVENT SPELLS FROM BEING USED UP!)
+## Begin Casting
+Casting a Spell requires making large, dramatic motions and speaking clear, recognizable incantations whilst using a focus and, if need be, materials to channel the magic.<br>
+Each spell has a given Casting Time that must be spent on these in order to create that Spell's effects.<br>
+A Spell can be interrupted at any point during its Casting Time, wasting any Actions used whilst MP and Materials are both safe.
 
+### Using a Focus
+A focus is an item that a creature can use with an available hand to cast certain Spells.
 In order to attempt casting a Spell they know, the caster must use an item recognized as focus for at least one Spell List that the given Spell belongs to.<br><br>
 
 In order to attempt casting a Spell bound to magic item (such as a spell-scroll), the item in question can be used as a focus to do so, provided the item allows it. Whether there are any standards the caster must meet and what those are is determined entirely by the item in question. If you're allowed, your focus proficiencies don't matter.<br>
 Most commonly, a magic item will already have defined standards a creature must meet to attune to it and allow only an attuned wielder to use it as a focus to cast its bound Spells.
 
-## Materials
-If a Spell has a material component, the caster must have access to the listed items in order to begin their attempt to cast that Spell. If the listed items have a defined price, it reflects the combined quality and quantity needed for the material to qualify.<br>
+### Providing Materials
+If a Spell has a material component, the caster must use a free hand to access the listed item(s) in order to begin their attempt to cast that Spell.<br>
+If the listed items have a defined price, it reflects both the quality and quantity needed for the material to qualify.<br>
 If the material component is consumed, it is irretrievably lost once the Spell has been successful cast, and not a moment before.
 
-## Begin Casting: Casting Time
-Each spell has a given Casting Time it takes to create its effects.<br>
-If a Spell's Casting Time is measured in Actions, that many Actions must be used to cast it during an Action Scene. Casting such a Spell is Interruptible, and being interrupted will waste all used Actions, but MP and Materials are both safe. Outside of an Action Scene, just cast freely.<br><br>
+### Casting Time
+If a Spell has a longer Casting Time, it can't be cast in an Action Scene if any of your Actions are used, and you can't use any Actions whilst casting it. Taking any damage or being successfully hit by any kind of Attack whilst casting such a Spell will interrupt the attempt.
 
-If a Spell has a longer Casting Time, it can't be cast in an Action Scene if any of your Actions are used, and you can't use any Actions whilst casting it. Taking any damage whilst casting such a spell will interrupt the attempt.
+## Determine Effect: Spending MP
+Each Spell has a defined Base Cost. To successfully complete casting a Spell, an amount of MP no lower than its Base Cost must be spent. Upon finishing the Casting Time of a Spell, the caster can spend MP on the casting without using any additional Actions, up to an amount equal to their Mana Spend Limit.
 
-## Fishing Casting: Spending MP
-Each Spell has a defined Base Cost. To successfully complete casting a Spell, an amount of MP no lower than its Base Cost must be spent. Upon finishing the Casting Time of a Spell, the caster can spend MP on the casting without using any additional Actions, up to an amount equal to their Mana Spend Limit.<br>
-If an attempted casting fails for any reason, including if the MP spent on it isn't enough to cover its Base Cost, no MP is spent. Refunds!
+### Temporary MP
+There are various abilities that can make creatures gain Excess MP. Excess MP can be spent in the same ways regular MP can be, but isn't bound your Maximum MP. There's nothing stopping you from spending both Excess and non-Excess MP together, as you have equal access to both.<br>
+Any Temporary HP a creature has are lost at the end of the current Shift.
 
 ### Casting Together
 If a Spell is being cast within the Reach of a different creature that knows that Spell, it can use 1 Action to join in on the casting at any time before it is finished. A creature stops being joined in it is Interrupted, following the normal rules for Interrupting the casting of a Spell, or if the caster is ever outside its Reach. This does *NOT* Interrupt the original caster.<br>
@@ -53,7 +59,7 @@ When the Casting time is finished, each creature joined in the casting can spend
 If more MP is spent on casting a Spell, the excess can be used on improving the spell through one or more or its available Empowerments. To use an Empowerment, simply add its listed Cost to the Spell's Base Cost and apply each of their defined modifications to the Spell's effects.<br>
 If an Empowerment has an "X" in its cost, you must choose a whole number value for X when you use the empowerment and use the same value for X in the description of its effect.
 
-## Casting Test
+## Finish Casting: Casting Test
 A "Casting Test" is a Magic Test of Intelligence, only made as part of casting a Spell.<br>
 If a Casting Test fails, the Spell that had it be made fails to resolve, sparing any materials and MP from being used or spent.<br>
 A "Casting Attack" counts as both a Magic Attack (made against defence, affected by range and reach), and a Casting Test (Must use Intelligence, prevents the Spell from resolving on fail).

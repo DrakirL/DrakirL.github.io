@@ -144,7 +144,7 @@ You have Perception/Darkvision?
 Choose Acid damage, Cold damage, Fire damage, or Lightning damage. You gain the following benefits:
 + You have 1 Resistance against your chosen damage type.
 + You can use 1 Action to exhale a torrent of energy (Range: Self, Area: Blast 15). Make a Casting Test. Each other creature within the area must make an Agility Save against your Magic Might, taking to damage equal to your Degree on a fail, or half as much on a success. The damage is of your chosen damage type.
-#### <br>
+
 ### Archetypical Adventurer
 Choose one of the following benefits:
 <br><br>

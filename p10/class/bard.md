@@ -35,7 +35,7 @@ Paragons of talent exploring all kinds of fields in all kinds of ways. <br>
 These are the Talents accessible to the Bard Class.
 
 ### Level 1: Bardic College
-Choose a Bard Subclass. You may count each Talent listed under it count as a Bard Class Talent.<br>
+Choose a Bard Subclass. Each talent listed under it counts as a Bard Class Talent for you.<br>
 Your options are the following:
 + College of Ambience
 + College of Blades
@@ -48,7 +48,6 @@ Your options are the following:
 + College of Tomfoolery
 + College of Valor
 + College of Whispers
-#### <br>
 
 Pick a Level 1 Talent from your chosen Bard Subclass.
 
@@ -56,35 +55,39 @@ Pick a Level 1 Talent from your chosen Bard Subclass.
 If you have Training with a musical instrument, you can use it as a focus to cast any Spell you know.
 
 ### Level 1: Inspiring Flair
-You can use the Boost Reaction to aid an allied creature within 10 paces of you, provided it can either see or hear you.
+You have a Flair Die, which is a d8.<br>
+Whenever you use the Boost or Distract Reaction, you may roll your Flair Die instead of the usual d6.<br><br>
+
+In addition, you can spend 1 MP at any time to increase your Reach for the next Boost Reaction you take during the current turn to 10 paces. When you do so, that Boost Reaction can increase the result of any kind of Test.<br>
+A creature that can't either see or hear you can't be boosted this way. (PHRASING?)
 
 ### Level 1: Jack of all Trades
 Whenever you make a Test of Skill using a Skill you haven't learned, you may add a bonus equal to half your Skill Bonus to your roll.
 
 ### Level 1: The Spirit of Adventure
 **Prerequisite:** Training (Any Musical Instrument).<br>
-During a Rest, you can entertain your party and yourself through music, oration, or some other form of artistic expression.<br>
+During a Rest, you can entertain your party through artistic expression, such as playing music or telling stories.<br>
 Upon finishing the Rest, you restore 1 HP and 1 MP to multiple creatures, up to a number equal to your Skill Bonus.
 
-### Level 2: Greater Aide?
+### Level 2: Greater Flair
 **Prerequisite:** *The Art of Magic*.<br>
 Learn one new Spell.<br>
-Your Help Die is now a d10. (PHRASING?)
+Your Flair Die is now a d10. (PHRASING?)
 
 ### Level 3: "Accellerando"?
 **Prerequisite:** *Inspiring Flair*.<br>
 After you use the Boost Reaction, you can regain 1 used Action.<br>
-After doing so, you can't do so again until you've regained your Actions.
+After doing so, you can't do so again until the end of your turn.
 
-### Level 4: Greatest Aide?
-**Prerequisite:** *Greater Aide?*.<br>
+### Level 4: Flairest of them All
+**Prerequisite:** *Greater Flair*.<br>
 Learn one new Spell.<br>
-Your Help Die is now a d12.
+Your Flair Die is now a d12.
 
 ### Level 5: Versatile Virtuoso
 **Prerequisite:** You've cast 3 different Spells before; one Arcane, one Divine, and one Primal.<br>
 On your turn, you can call any Spell you don't know to mind and cast it as if you knew it.<br>
-After casting a Spell this way, you can't do so again until you've finished a Rest.
+After casting a Spell this way, you can't do so again until the next Shift.
 
 ## Bard Subclass: College of Eloquence
 THEME: To excert your will as magic is the truest form of art. Some restrict themselves to one genre, but a broader understanding of what art *is*, will build the foundation for true greatness.

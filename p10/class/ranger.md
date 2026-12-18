@@ -1,7 +1,7 @@
 # Ranger
-Hardened explorers of all lands and terrains. <br>
-Flexible masters of the adventuring profession. <br>
-Ruthless hunters that could track down any foe to the edge of the earth. <br>
+Hardened explorers of all lands and terrains.<br>
+Flexible masters of the adventuring profession.<br>
+Ruthless hunters that could track down any foe to the edge of the earth.<br>
 
 ## Bonuses
 + **Class Group:** Expert
@@ -35,7 +35,7 @@ Ruthless hunters that could track down any foe to the edge of the earth. <br>
 These are the Talents accessible to the Ranger Class.
 
 ### Level 1: Professional Conclave
-Choose a Ranger Subclass. You may count each Talent listed under it count as a Ranger Class Talent.<br>
+Choose a Ranger Subclass. Each talent listed under it counts as a Ranger Class Talent for you.<br>
 Your options are the following:
 + Beastmasters' Conclave
 + Explorers' Conclave
@@ -48,29 +48,29 @@ Your options are the following:
 + Spiritcallers' Conclave
 + Trappers' Conclave
 + Weavewalkers' Conclave
-#### <br>
 
 Pick a Level 1 Talent from your chosen Ranger Subclass.
 
 ### Level 1: Ranger's Mark
-You can use 1 Action on your turn to focus your attention on a creature you can see.<br>
-Make a Martial Test against that creature's Defence. On a success, that creature becomes Marked by you for up to a day, requiring your Concentration.<br>
-Whenever you make an Attack against a creature you have Marked in this way, you may roll a Mark Die and add it to your total.<br>
-The size of your Mark Die depends on your Level, according to the table below:<br><br>
+You have a Mark Die, the size of which depends on your Level, according to the table below:
 
 Level 1 | Level 2 | Level 3 | Level 4 | Level 5
 :---: | :---: | :---: | :---: | :---: 
 d4 | d6 | d8 | d10 | d12
 
+You can use 1 Action on your turn to focus your attention on a creature you can see.<br>
+Make a Martial Test against that creature's Defence. On a success, that creature becomes Marked by you for up to a day, requiring your Concentration.<br>
+Whenever you make an Attack against a creature you have Marked in this way, you may roll your Mark Die and add it to your total.
+
 ### Level 1: Trailblazer
-Provided you are nor Encumbered or Burdened whilst travelling, you can do one of the following things as part of your journey:
+Provided you are neither Encumbered or Burdened whilst travelling, you can do one of the following things as part of your journey:
 + Focus on finding the least cumbersome route, letting your party ignore the effects of Difficult Terrain as you're travelling through it.
 + Properly preparing for the outside conditions, granting yourself and up to two other members of your party Advantage on any Test of Endurance made to avoid gaining Exhaustion.
 + Partaking in an Activity no longer than 1 hour. *(Scouting, Foraging, or Researching are suggested, as they would make sense in any outdoors environment and/or on any journey towards a specific destination.)*
 
 ### Level 1: Pathfinder
 **Prerequisite:** *Trailblazer*.<br>
-Provided you are not Encumbered or Burdened, you gain the following benefits:
+Provided you are neither Encumbered or Burdened, you gain the following benefits:
 + Your Walk Speed increases by 1 Pace.
 + You have Climb Speed and Swim Speed equal to your Walk Speed.
 + You can ignore the effects of Difficult Terrain as you're moving through it.
@@ -84,7 +84,8 @@ Upon finishing a Rest, you may select a different creature as your Priority Targ
 ### Level 2: Survivalist's Grit
 **Prerequisite:** *Trailblazer*.<br>
 Upon finishing a Rest while Exhausted, you still regain HP as normal.<br>
-Upon finishing a Rest while not Exhausted, you regain twice as much HP.
+Upon finishing a Rest while not Exhausted, you regain twice as much HP.<br>
+(PHRASING?)
 
 ### Level 3: Snap Judgement
 **Prerequisite:** *Ranger's Mark*.<br>
@@ -120,7 +121,7 @@ When you make an Attack against a creature entirely within your Companion's Reac
 
 ### Level 2: Ferocious Allies
 When either you or your Companion hits a creature with a Martial Attack, the other can make a single Martial Attack against the same creature, if able. (PHRASING?)
-After doing so, neither you or your Companion can do so again until you've regained your Actions.
+After doing so, neither you or your Companion can do so again until the end of your turn.
 
 ### Level 3: Let Loose?
 ???

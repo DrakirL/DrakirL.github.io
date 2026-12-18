@@ -33,7 +33,7 @@
 These are the Talents accessible to the Shaman Class.
 
 ### Level 1: Shamanic Calling?
-Choose a Shaman Subclass. You may count each Talent listed under it count as a Shaman Class Talent.<br>
+Choose a Shaman Subclass. Each talent listed under it counts as a Shaman Class Talent for you.<br>
 Your options are the following:
 + ?
 + ?
@@ -46,7 +46,6 @@ Your options are the following:
 + ?
 + ?
 + ?
-#### <br>
 
 Pick a Level 1 Talent from your chosen Shaman Subclass.
 

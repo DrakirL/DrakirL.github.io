@@ -36,7 +36,7 @@ Preachers of ??? <br>
 These are the Talents accessible to the Cleric Class.
 
 ### Level 1: Clerical Domain
-Choose a Cleric Subclass. You may count each Talent listed under it count as a Cleric Class Talent.<br>
+Choose a Cleric Subclass. Each talent listed under it counts as a Cleric Class Talent for you.<br>
 Your options are the following:
 + [Domain of Art](#cleric-subclass-domain-of-art)
 + [Domain of Death](#cleric-subclass-domain-of-death)
@@ -49,7 +49,6 @@ Your options are the following:
 + [Domain of Storms](#cleric-subclass-domain-of-storms)
 + [Domain of Trickery](#cleric-subclass-domain-of-trickery)
 + [Domain of War](#cleric-subclass-domain-of-war)
-#### <br>
 
 Pick a Level 1 Talent from your chosen Cleric Subclass.
 
@@ -76,7 +75,7 @@ You can use 3 Actions on your turn to make a prayer and try calling on your deit
 Describe the assistance you seek and roll a d20. If the number rolled is no higher than your Miracle Value, the prayer is immidiately answered as the deity directly intervenes, briefly appearing to provide the assistance you prayed for.<br>
 The GM decides how the intervention takes form, usually by creating the effects of any one Divine Spell without requiring any MP, materials, or additional casting time. *(Guideline: You'd roll with the player's Magic so damage scaling isn't an issue. Give God unlimited resources to spend!)*<br><br>
 
-If your deity fails to intervene, you can't call for its aid this way again until you've finished a Rest.<br>
+If your deity fails to intervene, you can't call for its aid this way again until the next Shift.<br>
 If your deity does intervene, you can't call for its aid this way again until you've finished a Long Rest.
 
 ### Level 1: Devotion (*Repeatable*)
@@ -137,7 +136,7 @@ After you've dealt damage to a creature with an Attack or Spell, you can Invoke 
 
 ### Level 1: Reaper
 Whenever you would deal either Physical or Spiritual damage to a creature, you may change its type to Withering damage.<br>
-Whenever you deal Withering damage to a creature, you can double that damage. After doubling damage this way, you can't do so again until you've finished a Long Rest.
+Whenever you deal Withering damage to a creature, you can double that damage. After doubling damage this way, you can't do so again until the next Shift.
 
 ### Level 5: Inescapable Destruction
 Any Withering damage you deal to a creature ignores Resistance.<br>
@@ -192,14 +191,14 @@ After Invoking your deity this way, a faint glow lingers in the area for a Minut
 When a creature entirely within 5 paces of you makes an Attack, you can use 1 Action and spend 1 MP to impose Disadvantage on that Attack. A creature that can't be Blinded is not affected.
 
 ## Cleric Subclass: Domain of Magic
-THEME: The greatest gift world has bestowed its denizens is the potential for wielding magic, for what could be greater than the power to decide the shape of your own reality. True freedom is granted though the pursuit of such agency, and true good is to encourage for all in their pursuit.
+THEME: The greatest gift the world has bestowed its denizens is the potential for wielding magic, for what could be greater than the power to decide the shape of your own reality. True freedom is granted though the pursuit of such agency, and true good is to make this pursuit widespread.
 
 ### Inherent Properties
 + **Domain Spells:** The following Spells count as Divine Spells for you (learning and casting. Phrasing?): *Magic Missiles*, *Identify*, *Teleport*.
 
-### Level 1: Invocation - Spell Surge
+### Level 1: Invocation - Action Surge
 **Prerequisite:** *Sacred Order*.<br>
-You can Invoke your deity at any point to regain up to 3 Actions and immidiately use them to cast a single Spell you know. You may not use Actions gained this way to do anything else.
+You can Invoke your deity at any point to gain 2 extra Actions until the end of your turn.
 
 ### Level 1: Bestowed Adaptability
 Gain the *Adaptability* Talent, ignoring its prerequisite. If you already have it, pick another Level 1 Talent of your choice.<br>
@@ -292,23 +291,23 @@ As you regain your Actions, you can Invoke your deity to turn invisible until th
 For the duration, your actions and movements leave no tracks and make no noise unless you specifically allow it, and no Test you make against another creature's Awareness can gain Disadvantage.
 
 ### Level 1: Duplicity
-You can use 1 Action on your turn to create an illusion where a perfect Duplicate of yourself appears in an unoccupied space that you can see within 10 paces of you. The following rules apply for your Duplicate:
+You can use 1 Action on your turn to create an illusion where a perfect Duplicate of yourself appears in an unoccupied space you can see within 10 paces of you. The following rules apply for your Duplicate:
 + If a Duplicate is more than 50 paces away from you when you end your turn, it disappears.
 + When you take the Move Action, your Duplicate gets the same amount of movement as you do, which it may use simultaneously as though it was a real independant creature. PHRASING?
 + You can use the Boost Reaction as though you were in your Duplicate's space, but you must use your own senses. The Duplicate's ability to aid is limited by its inability to physically interact with the world, but it can provide aid to you as though it were a real independant creature.
 + You can cast and contribute to Spells as though you were in the Duplicate's space, but you must use your own senses.
-#### <br>
 
 You can maintain the illusion for up to a Minute, requiring your Concentration. Your Duplicate vanishes as the illusion ends.<br>
-After the illusion ends, you can't create it again until you've either finished a Rest or entered a new Action Scene.
+After the illusion ends, you can't create it again until the next Shift.
 
 ### Level 3: Fake-Out? Switcheroo?
 **Prerequisite:** *Duplicity*.<br>
-You can use 1 Action on your turn to swap places with a Duplicate you can see. PHRASING? DETAILS?
+You can use 1 Action on your turn to swap places with a Duplicate you can see. (PHRASING? DETAILS?)
 
 ### Level 5: Multiplicity
 **Prerequisite:** *Duplicity*.<br>
-When you use *Duplicity*, you can creatue up to 4 separate Duplicates of yourself instead of a single one.
+When you use *Duplicity*, you can create up to 4 separate Duplicates of yourself instead of a single one.<br>
+After using an Action as though you were in a Duplicate's space, you regain 1 Action. After doing so, you can't do so again until the end of your turn.
 
 ## Cleric Subclass: Domain of War
 THEME: Combat. Battle. Warfare. Sport. All are variations of the concept of conflict and the resolution thereof - a fundamental part of any world with more than one thinking mind.
@@ -322,7 +321,7 @@ When you or another creature you can see within 5 paces of you makes an Attack, 
 
 ### Level 1: War Priest
 After you attempt to cast a Divine Spell, whether it succeeded or not, you can make a single Martial Attack.<br>
-After doing so, you can't do so again until you've regained your Actions.
+After doing so, you can't do so again until the end of your turn.
 
 ### Level 2: ???
 ???

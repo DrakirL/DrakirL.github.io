@@ -34,7 +34,7 @@ Powerful sages that bend reality to their wims. <br>
 These are the Talents accessible to the Wizard Class.
 
 ### Level 1: Mystical Study
-Choose a Wizard Subclass. You may count each Talent listed under it count as a Wizard Class Talent.<br>
+Choose a Wizard Subclass. Each talent listed under it counts as a Wizard Class Talent for you.<br>
 Your options are the following:
 + Artificery?
 + Chaos Theory
@@ -47,7 +47,6 @@ Your options are the following:
 + School of Illusion
 + School of Necromancy
 + School of Transmutation
-#### <br>
 
 Pick a Level 1 Talent from your chosen Wizard Subclass.
 
@@ -68,7 +67,7 @@ As you cast an Arcane Spell with a Casting Time no longer than a Minute, you can
 You learn 2 Arcane Spells.
 
 ### Level 2: Focused Intent
-During a Rest, you can focus you mind to intentionally draw strength from the ambiant mana of your surroundings.<br>
+During a Rest, you can focus you mind to intentionally draw energy from the ambiant mana of your surroundings.<br>
 Upon finishing the Rest, you gain MP equal to your MP Bonus.
 
 ### Level 3: Improved Spell Mastery
@@ -140,8 +139,8 @@ Cast without using a focus?
 ### Level 4: ???
 ???
 
-### Level 5: ???
-???
+### Level 5: Versatile Virtuoso?
+You gain the *Versatile Virtuoso* Bard Class Talent. (PHRASING? DETAILS?)
 
 ## Wizard Subclass: School of Abjuration
 THEME: Some fight fire with fire. You fire with an extinguisher. Your approach is highly efficient.
@@ -175,9 +174,12 @@ You learn 2 Arcane Divination Spells.<br>
 The time and cost required to make a Spell Scroll is halved, provided the Spell you bind to it is a Divination Spell.
 
 ### Level 1: Efficient Ritualist?
-When you cast a Divination Spell with a Base Cost no higher than your Level that doesn't force you to make a Casting Test, you can cast it as a Ritual<br>
+When you cast a Divination Spell with a Base Cost no higher than your Level that doesn't force you to make a Casting Test, you can cast it as a Ritual.<br>
 When you cast a Spell as a Ritual this way, its Base Cost becomes 0.<br>
-When you cast a Spell with a Casting Time measured in Actions as a Ritual this way, its Casting Time becomes a minute.
+When you cast a Spell with a Casting Time measured in Actions as a Ritual, its Casting Time becomes a Minute.
+
+OR???
+After you successfully cast a Divination Spell that doesn't force you to make a Casting Test, you gain Temporary MP equal to the MP you spent on that casting.
 
 ### Level 1/2?: Portent
 Upgrade to *Focused Intent*?

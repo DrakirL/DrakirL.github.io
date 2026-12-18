@@ -34,7 +34,7 @@
 These are the Talents accessible to the Exorcist Class.
 
 ### Level 1: Profane Order
-Choose an Exorcist Subclass. You may count each Talent listed under it count as a Exorcist Class Talent.<br>
+Choose an Exorcist Subclass. Each talent listed under it counts as a Exorcist Class Talent for you.<br>
 Your options are the following:
 + Order of the Ancients
 + Order of Bloodletters
@@ -47,7 +47,6 @@ Your options are the following:
 + Order of Lycanthropes
 + Order of Mutants
 + Order of the Ordning
-#### <br>
 
 Pick a Level 1 Talent from your chosen Exorcist Subclass.
 
@@ -62,18 +61,18 @@ Whenever you score a hit with a Martial Attack against a Sworn Enemy, you may in
 **Prerequisite:** *Sworn Enemy*.<br>
 When you target a creature with a Martial Attack, you can first spend 1 MP to Brand it.<br>
 While a creature is Branded by you, it counts as a Sworn Enemy for you.<br>
-You also know the direction towards the Branded creature’s location at all times, provided it is on the same plane of existence as you.<br><br>
+You also know the direction towards the Branded creature’s location at all times, provided it is on the same plane of existence.<br><br>
 
 Your Brand remains for up to a day, until you Brand a different creature, you use 1 Action on your turn to touch the creature and remove your Brand, or your Brand is dispelled (as if it were a Spell you casted).
 
 ### Level 1: Enhancement? Rite
-You can use 1 Action on your turn to enhance up to two weapons you're holding. You can use a weapon you've enhanced this way as though it was any type of Focus. The enhancement remains for a minute, until you let go of the weapon, or you use this ability again.<br>
+You can use 1 Action on your turn to enhance up to two weapons you're holding. You can use a weapon you've enhanced this way as though it was any type of Focus. The enhancement remains for up to a Minute, but ends if you let go of the weapon or use this ability again.<br>
 When you enhance the weapon, choose one Elemental or Spiritual damage type. When you deal damage with the enhanced weapon, you may change any Physical damage dealt to the type you chose.
 
 ### Level 1: Sixth Sense
 **Prerequisite:** *Sworn Enemy*.<br>
 You can sense if there are any Sworn Enemies, or a lingering effect caused by one, within "the current league/area". (PHRASING? DETAILS?)<br>
-You can use 1 Action on your turn to detect the exact position of each Sworn Enemy within 100 paces of you.
+You can use 1 Action on your turn to detect the exact position of each Sworn Enemy within 100 paces of you. After doing so, you can't do so again until the next Shift.
 
 ### Level 2: Nowhere to Hide
 **Prerequisite:** *Baleful Brand*.<br>
@@ -124,7 +123,7 @@ THEME: Lost relics, forbidden scriptures, malicious curses. Everything man made 
 
 ### Level 1: Malediction
 You can use 1 Action on your turn to place a curse on a creature you can see within 10 paces or that is branded by you. Requires Concentration. (DETAILS?)
-Once you've done so, you can't do so again until you've finished a Rest.
+After doing so, you can't do so again until you've finished a Rest.
 
 ## Exorcist Subclass: Order of the Fallen Star
 THEME: Space beyond space. Time beyond time. The foundational properties of reality buckle to your will. (PHRASING?)

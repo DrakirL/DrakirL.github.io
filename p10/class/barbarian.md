@@ -35,7 +35,7 @@
 These are the Talents accessible to the Barbarian Class.
 
 ### Level 1: Primal Path
-Choose a Barbarian Subclass. You may count each Talent listed under it count as a Barbarian Class Talent.<br>
+Choose a Barbarian Subclass. Each talent listed under it counts as a Barbarian Class Talent for you.<br>
 Your options are the following:
 + [The Ancestral Path](#barbarian-subclass-the-ancestral-path)
 + [The Berserker's Path](#barbarian-subclass-the-berserkers-path)
@@ -48,7 +48,6 @@ Your options are the following:
 + [The Wild Soul's Path](#barbarian-subclass-the-wild-souls-path)
 + [The Wrestling Legend's Path](#barbarian-subclass-the-wrestling-legends-path)
 + [The Zealot's Path](#barbarian-subclass-the-zealots-path)
-#### <br>
 
 Pick a Level 1 Talent from your chosen Barbarian Subclass.
 
@@ -60,11 +59,10 @@ While your Rage is active, the following rules apply:
 + You can't maintain Concentration.
 + Any Physical damage you take is halved.
 + Any Physical damage you deal with a Martial Melee Attack is doubled.
-+ No Attack can Interrupt you, unless its Degree of Success is higher than Baseline.
-#### <br>
++ If you are hit by a Sudden Strike that only deals damage to you, it will not Interrupt you.
 
-After you regain your Actions whilst your Rage is active, you must either end your Rage or use 1 Action to maintain it.<br>
-After your Rage ends, you can't enter it again until you've either finished a Rest or entered a new Action Scene.
+After ending your turn whilst your Rage is active, you must either end your Rage or use 1 Action to maintain it.<br>
+After your Rage ends, you can't enter it again until the next Shift.
 
 ### Level 1: Unbound
 Provided you are wearing no armor, you can gain Protection equal to your Strength. Whilst you're using this Protection, your Walk Speed is increased by 2 paces.<br><br>
@@ -75,19 +73,21 @@ If Barbarian is your Main Class, increase both your Strength and your Agility by
 When you make Martial Melee Attack against a creature, you may do so with reckless abandon to make it with Advantage. If you do so, the target treats that Attack as Interruptible.
 
 ### Level 1: Danger Sense
-**Prerequisite:** *Unbound*.<br>
-Provided you aren't Blinded, Deafened, or Incapacitated, you gain Advantage on any Strength or Agility Save you make against an effect you sense coming, such as a Spell being cast or a trap being triggered.
+Provided you aren't Blinded, Deafened, or Incapacitated, you can use the following abilities:
++ When you would fail a Save, you can roll a d12 and add it to your total.
++ When a creature would succeed on a Test against your Awareness, you can roll a d12 and add it to your Awareness against that Test.
+
+After using either of these abilities, you can't do so again until you've either finished a Rest or entered a Rage.
 
 ### Level 2: Brutal Finisher
-When you hit a creature with a Martial Melee Attack and its remaining HP is no higher than the combined damage it took from that attack, you can have that damage be Lethal.<br>
-If the target's remaining HP is greater than 0 when it is dealt Lethal damage this way, set its remaining HP to 0.
+After you deal damage to a creature with a Martial Melee Attack on your turn and the target's remaining HP is no more than the combined damage it took from that attack, you can reduce its remaining HP to 0 and treat that damage as Lethal.
 
 ### Level 3: Surging Fury
 **Prerequisite:** *Rage!*.<br>
 When you enter your Rage on your turn, you may also move up to your Speed (PHRASING?) and make a Martial Melee Attack as part of the same Action.
 
 ### Level 4: Unfaltering
-Provided you aren't Blinded, Deafened, or Incapacitated, no Save you make can gain Disadvantage.
+After you take Lethal damage whilst not already on Death's Door, you can make a Difficulty 15 Strength Save and regain 1* HP. If your resulting HP ends up being greater than 0, the triggering damage is no longer Lethal and you gain no Exhaustion from it.
 
 ### Level 5: Untempered Frenzy
 **Prerequisite:** *Rage!*.<br>
@@ -107,10 +107,10 @@ THEME: UNSTOPPABLE!!!! (Phrasing?) (Focus on personal midfight defence and AOE d
 ### Level 1: Menacing Presence?
 **Prerequisite:** *Rage!*.<br>
 When you enter your Rage, choose any number of creatures within 10 paces of you. Provided a creature can see or hear you, it must make a Will Save against your Martial Might or be Frightened of you until your Rage ends.<br>
-When a creature that is Frightened this way regains its Actions, it may repeat the Save. On a success, it stops being Frightened of you.
+When a creature that is Frightened ends its turn, it may repeat the Save. On a success, it stops being Frightened of you.
 
 ### Level 1: Frenzied Flailing
-You can use 2 Actions on your turn to make up to 3 Martial Melee Attacks, provided each Attack is made against a different creature.
+You can use 2 Actions on your turn to make any number of Martial Melee Attacks, provided each Attack is made against a different creature.
 
 ### Level 2: Mindless Rage
 **Prerequisite:** *Rage!*.<br>
@@ -119,7 +119,7 @@ If you are Charmed or Frightened when you enter your Rage, the effects of those 
 
 ### Level 3: Carve a Path?
 After you deal Lethal damage to a creature on your turn, you can regain 1 used Action.<br>
-After doing so, you can't do so again until you've regained your Actions.
+After doing so, you can't do so again until the end of your turn.
 
 ### Level 4: ???
 More damage to frightened creatures?
@@ -141,8 +141,9 @@ Whenever you make a Martial Melee Attack against a creature with fewer HP than i
 When a creature from within your Reach moves out of your Reach, you can use 1 Action to move to the space they left and make a Sudden Strike against it?
 
 ### Level 3: Heart of the Enemy
-You can spend a Minute eating a vital organ of a creature that's been dead for no longer than an Hour to regain HP equal to your Maximum HP. Any excess healing gained this way becomes Temporary HP.<br>
-Once you've gained any HP this way, you can't do so again until you've finished a Long Rest.
+You can spend a Minute eating a vital organ of a creature that's been dead for no longer than an Hour, savoring the thrill and the flavor.<br>
+After doing so, you regain HP equal to your Maximum HP, but you can't regain HP this way again until you've finished a Long Rest.<br>
+Any excess healing gained this way becomes Temporary HP.
 
 ### Level 4: ???
 ???
@@ -242,8 +243,9 @@ THEME: WWE, BABY!!! (Phrasing?) (Focus on hard single target shut down leading i
 THEME: ???
 
 ### Level 1: ???
-**Prerequisite:** *Rage!*.<br>
-While Raging, deal extra Radiant or Umbral damage on hit. Once before regaining Actions. (PHRASING? DETAILS!)
+**Prerequisite:** *Rage!*?<br>
+Deal extra Radiant or Umbral damage on hit. You choose which when you gain this talent. (PHRASING? DETAILS!)<br>
+After dealing damage this way, you can't do so again until you've either finished a Rest or entered a Rage.
 
 ### Level 5: Rage Beyond Death
 **Prerequisite:** *Rage!*.<br>

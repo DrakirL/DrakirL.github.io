@@ -34,7 +34,7 @@
 These are the Talents accessible to the Warlock Class.
 
 ### Level 1: Eldritch Patron
-Choose a Warlock Subclass. You may count each Talent listed under it count as a Warlock Class Talent.<br>
+Choose a Warlock Subclass. Each talent listed under it counts as a Warlock Class Talent for you.<br>
 Your options are the following:
 + [The Archfey's Agent](#warlock-subclass-the-archfeys-agent)
 + [The Celestial's Agent](#warlock-subclass-the-celestials-agent)
@@ -47,20 +47,19 @@ Your options are the following:
 + [The Relic's Agent](#warlock-subclass-the-relics-agent)
 + [The Undying's Agent](#warlock-subclass-the-undyings-agent)
 + [The Watcher Beyond's Agent](#warlock-subclass-the-watcher-beyonds-agent)
-#### <br>
 
 Pick a Level 1 Talent from your chosen Warlock Subclass.
 
 ### Level 1: Pact Boon
-You have recieved a Boon from a greater entity, in the shape of a physical object, intended to either aid you in fulfilling your end of the bargain or as a means of fulfilling its end of the bargain to you. Regardless of its nature as an object, you can use your Boon as a focus to cast any Spell you know.<br>
+You have recieved a Boon from a greater entity, in the shape of a physical object, intended to either aid you in your goals or as a means of letting you meet its demands. Regardless of its nature as an object, you can use your Boon as a focus to cast any Spell you know.<br>
 Choose one of the following benefits:
 
 #### Boon of the Bauble
 Your Boon is an accessory radiating an eldritch aura you must perpetually wear. No-one, including yourself, is able to remove it from your person. Wearing it does not count towards your carrying capacity.<br>
-You can perform an hour-long ritual to summon a *Familiar*. You can only have one familiar at a time. (PHRASING? DETAILS!)<br>
+You can perform a minute-long ritual to summon a *Familiar*. You can only have one familiar at a time. (PHRASING? DETAILS!)<br>
 Your Familiar is a Tiny creature of the same type as the entity that gave you the Boon. Its Level is the same as yours, each of its Attributes is 0, and it has 4 Walk Speed and 4 Fly Speed.<br>
 It understands all languages you do (though it can't speak) and shares all your Learned Skills and Training.<br>
-In an Action Scene, it has 1 Action each round, but can move once before using it on its turn. (PHRASING?)<br>
+It has 1 Action each round during Action Scenes, but can move once before using it on its turn. (PHRASING?)<br>
 Your Familiar has no MP of its own, instead sharing access to yours.<br><br>
 
 Your Familiar can use 1 Action on its turn to make a Magic Range Attack with a range of 5 paces, dealing 1* damage on a hit. You choose the type for this damage when you gain this feature.<br><br>
@@ -78,9 +77,9 @@ If Warlock is your main Class, you also gain the following benefits:
 + You become Proficient with Advanced Melee Weapons and Heavy Armor.
 
 #### Boon of the Book
-Your Boon is a tome full of otherworldly glyphs and pictures that only you can comprehend. The contents of the tome detail<br>
-You can perform a minute-long ritual reading your Boon to ask a question directed towards the entity that gifted it to you. One blank page within the Boon is filled in with the answer it gives to your question. Your Boon starts with 10 blank pages.<br>
-You can perform a minute-long ritual to summon a new copy of your Boon into your hands, causing the original to disintegrate, wherever it is.<br><br>
+Your Boon is a tome full of otherworldly glyphs and pictures that only you can comprehend. The contents of the tome detail ???<br>
+You can perform an hour-long ritual reading your Boon to ask a question directed towards the entity that gifted it to you. One blank page within the Boon is filled in with the answer it gives to your question. Your Boon starts with 10 blank pages.<br>
+You can perform an hour-long ritual to summon a new copy of your Boon into your hands, causing the original to disintegrate, wherever it is.<br><br>
 
 If Warlock is your main Class, you also gain the following benefits:
 + You belong to the Mage Class Group.
@@ -92,7 +91,7 @@ You gain one of the following benefits, determined by the Boon you've chosen:
 
 #### Boon of the Bauble
 Learn one new Spell.
-Get a whole bunch of money?
+An item of your choice is summoned for you. An item summoned this way can be no larger than you and no more valuable than 500 gp. (GOOD ENOUGH)?
 
 #### Boon of the Blade
 Learn one new Spell.
@@ -102,9 +101,12 @@ Increase your Maximum HP by 1.
 Learn one new Spell.
 Add 5 blank pages to your Boon.
 
-### Level 1: Overwhelming Power
-You can spend any combination of both MP and HP to empower a Spell as you cast it.<br>
-HP spent this way doesn't count towards your Mana Spend Limit. You can't go into the negatives. (PHRASING???)
+### Level 1: Power Overwhelming!
+**Prerequisite:** HP Bonus (3+). MP Bonus (3+).<br>
+Raise your Death Threshold by 1.<br>
+Lower your Standard Stress by 1?<br>
+You can go into MP debt. (PHRASING???)<br>
+After spending more than you have, you gain Exhaustion equal to the excess.
 
 ### Level 2: Greater Secrets?
 ???
@@ -117,11 +119,11 @@ You gain one of the following benefits, determined by the Boon you've chosen:
 If your Familiar isn't Incapacitated when an Action Scene starts, it can take an extra turn before the start of the first Round.
 
 #### Boon of the Blade
-When an Attack is made against your or a target entirely within your Reach, you can use 1 Action to Block against that attack with your Boon using a d10.
+When an Attack is made against a target entirely within your Reach, you can use 1 Action to Block against that attack with your Boon using a d10.
 
 #### Boon of the Book
 You can perform a minute-long ritual reading your Boon to regain all your MP.
-Once you've done so, you can't do so again until you've finished a Long Rest.
+After doing so, you can't do so again until you've finished a Long Rest.
 
 ### Level 4: Greatest Secret?
 ???
@@ -164,13 +166,13 @@ THEME: Your patron is an ancient dragon; a titan whose presence shapes even the 
 SUGGESTED SPELLS: "Fireball and Co", Gift of Flight?, Shapechange?
 
 ## Warlock Subclass: The Masterwork's Agent
-THEME: Your patron is a unique Construct; an infinitely complex system following immutable instructions, and you are a useful tool for its purposes.<br>
+THEME: Your patron is a unique Construct; an incredibly complex system following immutable instructions, and you are a useful tool for its purposes.<br>
 SUGGESTED SPELLS: Borrowed Knowledge, Teleport, ???
 
 ### Level 1: Analyze?
 ???
 ### Level 1: Optimize?
-You can spend an hour reconfiguring your Attributes in any way, as long as the total remains the same and no Attribute is lower than 0 or higher than 5. (PHRASING?)<br>
+You can spend an Hour reconfiguring your Attributes in any way, as long as the total remains the same and no Attribute is lower than 0 or higher than 5. (PHRASING?)<br>
 After doing so, you can't do so again until you've finished a Long Rest.
 
 ### Level 2: ???

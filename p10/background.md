@@ -1,14 +1,13 @@
 # Background 
 A character's background is the road they've taken in life since before the call of adventure.<br>
 It is usually defined as an occupation or a state of being such as "Baker", "Refugee from Tarnrow", or "Without older memories".<br>
-The benefits gained from your background customizable, as long as you follow this template:<br>
+The benefits gained from your background customizable, as long as you follow this template:
 + You learn any one language.
 + You gain any one Training.
 + Starting Skills: Learn 4 different Skills, each listed under a different Attribute.
 + Background Talent: Pick a Level 1 Talent with no other prerequisites.
 + You start with equipment and/or coinage worth a total of 25 gp (A good amount for a level 0 or 1 character).
 + Bonus Equipment: A thematically appropriate set of clothes. You can buy spare sets if you want, but being naked is NOT the default.
-#### <br>
 
 Below follows some pre-made example backgrounds made using these guidelines. <br>
 *NOTE: This is also the step where you write your backstory and name your first Saga*
@@ -23,7 +22,6 @@ Background Talent: *Professional*?<br><br>
 Your equipment consists of:
 + ???
 + A pouch containing 10 gp.
-#### <br>
 
 Suggested Personality Traits: ???
 
@@ -39,7 +37,6 @@ Your equipment consists of:
 + A signet ring.
 + ???
 + A pouch containing 20? gp.
-#### <br>
 
 Suggested Personality Traits: ???
 *Note: The papers could be invaluable for your reputation, but since they're technically just paper and ink, their gp value is very low*
@@ -54,7 +51,6 @@ Background Talent: *Tough*?<br><br>
 Your equipment consists of:
 + ???
 + A pouch containing 15? gp.
-#### <br>
 
 Suggested Personality Traits: ???
 
@@ -68,6 +64,5 @@ Background Talent: *Musician*?<br><br>
 Your equipment consists of:
 + ???
 + A pouch containing 15? gp.
-#### <br>
 
 Suggested Personality Traits: ???
